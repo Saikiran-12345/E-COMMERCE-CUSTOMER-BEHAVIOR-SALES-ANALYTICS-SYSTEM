@@ -1,0 +1,1 @@
+export const FEATURE_NOTIFICATION_SYSTEM = true;
