@@ -1,0 +1,7 @@
+{
+  "theme": "light",
+  "currencySymbol": "$",
+  "dashboardPeriod": "monthly",
+  "enableAlerts": true,
+  "enableRecommendations": true
+}

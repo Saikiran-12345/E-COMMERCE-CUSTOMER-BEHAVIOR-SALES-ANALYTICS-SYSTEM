@@ -1,0 +1,47 @@
+[
+  {
+    "categoryId": "cat-1",
+    "name": "Electronics",
+    "description": "Smartphones, laptops, smart home accessories, and gadgets.",
+    "productCount": 6,
+    "sales": 32,
+    "revenue": 14380.00,
+    "status": "ACTIVE"
+  },
+  {
+    "categoryId": "cat-2",
+    "name": "Apparel",
+    "description": "Men's and women's clothing, footwear, and activewear.",
+    "productCount": 5,
+    "sales": 45,
+    "revenue": 2480.50,
+    "status": "ACTIVE"
+  },
+  {
+    "categoryId": "cat-3",
+    "name": "Home & Kitchen",
+    "description": "Kitchen appliances, dining accessories, cookware, and home decor.",
+    "productCount": 5,
+    "sales": 18,
+    "revenue": 3150.00,
+    "status": "ACTIVE"
+  },
+  {
+    "categoryId": "cat-4",
+    "name": "Sports & Outdoors",
+    "description": "Fitness equipment, outdoor gear, camping gear, and athletic accessories.",
+    "productCount": 4,
+    "sales": 22,
+    "revenue": 4580.00,
+    "status": "ACTIVE"
+  },
+  {
+    "categoryId": "cat-5",
+    "name": "Books",
+    "description": "Fiction, non-fiction, academic literature, and audiobooks.",
+    "productCount": 4,
+    "sales": 55,
+    "revenue": 1100.00,
+    "status": "ACTIVE"
+  }
+]

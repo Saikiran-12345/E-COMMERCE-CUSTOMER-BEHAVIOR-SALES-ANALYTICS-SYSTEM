@@ -1,0 +1,30 @@
+[
+  {
+    "notificationId": "notif-1",
+    "type": "LOW_STOCK",
+    "message": "Product 'Polarized Sport Sunglasses' is low on stock (5 items left). Consider restocked.",
+    "timestamp": "2026-08-28T09:00:00Z",
+    "isRead": false
+  },
+  {
+    "notificationId": "notif-2",
+    "type": "ABANDONED_CART",
+    "message": "High cart abandonment rate detected in Category 'Electronics' (62% over last 24h).",
+    "timestamp": "2026-08-28T12:30:00Z",
+    "isRead": false
+  },
+  {
+    "notificationId": "notif-3",
+    "type": "LARGE_ORDER",
+    "message": "High value order ord-1026 ($1299.00) completed by Jane Smith.",
+    "timestamp": "2026-08-25T14:45:00Z",
+    "isRead": false
+  },
+  {
+    "notificationId": "notif-4",
+    "type": "REVENUE_MILESTONE",
+    "message": "Daily revenue milestone reached! Today's sales crossed $2,000.00.",
+    "timestamp": "2026-08-25T18:00:00Z",
+    "isRead": true
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "noteId": "note-001",
+    "customerId": "cust-001",
+    "type": "COMPLAINT",
+    "content": "Customer reported headphones microphone is very quiet on Zoom calls. Guided them through resetting the Bluetooth profile. They will call back if it persists.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-07-28T14:30:00Z",
+    "isPinned": true
+  },
+  {
+    "noteId": "note-002",
+    "customerId": "cust-001",
+    "type": "SUPPORT",
+    "content": "Follow-up call: headphone microphone is still defective. Customer requests return. Emailed return shipping label for free return.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-01T10:10:00Z",
+    "isPinned": false
+  },
+  {
+    "noteId": "note-003",
+    "customerId": "cust-002",
+    "type": "SALES",
+    "content": "Expressed interest in Ergonomic Office Chair. Offered a $10 discount if purchased this week. Sent personalized email.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-10T16:00:00Z",
+    "isPinned": false
+  },
+  {
+    "noteId": "note-004",
+    "customerId": "cust-003",
+    "type": "GENERAL",
+    "content": "Customer requested information about shoe width dimensions. Informed them that Running Shoes (prod-008) run slightly narrow and advised sizing up by half a size.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-09T11:45:00Z",
+    "isPinned": true
+  },
+  {
+    "noteId": "note-005",
+    "customerId": "cust-004",
+    "type": "COMPLIMENT",
+    "content": "Called to praise the fast delivery of their espresso machine. Said they would write a 5-star review on the store.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-22T09:15:00Z",
+    "isPinned": false
+  },
+  {
+    "noteId": "note-006",
+    "customerId": "cust-005",
+    "type": "COMPLAINT",
+    "content": "Emailed complaining about the color mismatch of the leather handbag they received. Replied explaining differences in photography lighting and offered a full refund or exchange.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-28T09:00:00Z",
+    "isPinned": false
+  }
+]

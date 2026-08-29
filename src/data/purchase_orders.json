@@ -1,0 +1,80 @@
+[
+  {
+    "poId": "po-001",
+    "supplierId": "sup-001",
+    "supplierName": "TechParts Global",
+    "status": "RECEIVED",
+    "items": [
+      {
+        "productId": "prod-001",
+        "productName": "Ergonomic Mechanical Keyboard",
+        "quantity": 50,
+        "unitCost": 45.00,
+        "totalCost": 2250.00,
+        "receivedQuantity": 50
+      },
+      {
+        "productId": "prod-003",
+        "productName": "Wireless Noise-Canceling Headphones",
+        "quantity": 30,
+        "unitCost": 90.00,
+        "totalCost": 2700.00,
+        "receivedQuantity": 30
+      }
+    ],
+    "totalAmount": 4950.00,
+    "expectedDeliveryDate": "2024-07-30T17:00:00Z",
+    "actualDeliveryDate": "2024-08-01T09:30:00Z",
+    "notes": "Urgent restock of top electronic accessories.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-07-23T11:00:00Z",
+    "receivedAt": "2024-08-01T09:30:00Z"
+  },
+  {
+    "poId": "po-002",
+    "supplierId": "sup-004",
+    "supplierName": "SportsPro Distributors",
+    "status": "SENT",
+    "items": [
+      {
+        "productId": "prod-009",
+        "productName": "Waterproof Backpack",
+        "quantity": 80,
+        "unitCost": 25.00,
+        "totalCost": 2000.00
+      },
+      {
+        "productId": "prod-010",
+        "productName": "Stainless Steel Water Bottle",
+        "quantity": 100,
+        "unitCost": 8.50,
+        "totalCost": 850.00
+      }
+    ],
+    "totalAmount": 2850.00,
+    "expectedDeliveryDate": "2024-09-10T17:00:00Z",
+    "notes": "Preparation for Autumn hiking season catalog.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-28T14:15:00Z"
+  },
+  {
+    "poId": "po-003",
+    "supplierId": "sup-003",
+    "supplierName": "HomeStyle Solutions",
+    "status": "DRAFT",
+    "items": [
+      {
+        "productId": "prod-012",
+        "productName": "Ergonomic Office Chair",
+        "quantity": 20,
+        "unitCost": 110.00,
+        "totalCost": 2200.00
+      }
+    ],
+    "totalAmount": 2200.00,
+    "expectedDeliveryDate": "2024-09-25T17:00:00Z",
+    "notes": "Low stock warning trigger, creating draft PO.",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-29T10:00:00Z"
+  }
+]

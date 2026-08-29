@@ -1,0 +1,86 @@
+[
+  {
+    "regionId": "geo-001",
+    "city": "New York",
+    "state": "NY",
+    "country": "USA",
+    "totalOrders": 142,
+    "totalRevenue": 28450.60,
+    "totalCustomers": 94,
+    "avgOrderValue": 200.35,
+    "growthRate": 12.4,
+    "topCategory": "Electronics"
+  },
+  {
+    "regionId": "geo-002",
+    "city": "Los Angeles",
+    "state": "CA",
+    "country": "USA",
+    "totalOrders": 118,
+    "totalRevenue": 21840.20,
+    "totalCustomers": 82,
+    "avgOrderValue": 185.08,
+    "growthRate": 8.7,
+    "topCategory": "Fashion"
+  },
+  {
+    "regionId": "geo-003",
+    "city": "Chicago",
+    "state": "IL",
+    "country": "USA",
+    "totalOrders": 85,
+    "totalRevenue": 14280.90,
+    "totalCustomers": 64,
+    "avgOrderValue": 168.01,
+    "growthRate": 5.2,
+    "topCategory": "Home & Garden"
+  },
+  {
+    "regionId": "geo-004",
+    "city": "London",
+    "state": "England",
+    "country": "UK",
+    "totalOrders": 96,
+    "totalRevenue": 18260.40,
+    "totalCustomers": 71,
+    "avgOrderValue": 190.21,
+    "growthRate": 15.6,
+    "topCategory": "Electronics"
+  },
+  {
+    "regionId": "geo-005",
+    "city": "Toronto",
+    "state": "ON",
+    "country": "Canada",
+    "totalOrders": 74,
+    "totalRevenue": 11980.50,
+    "totalCustomers": 55,
+    "avgOrderValue": 161.89,
+    "growthRate": 9.3,
+    "topCategory": "Sports"
+  },
+  {
+    "regionId": "geo-006",
+    "city": "Berlin",
+    "state": "Berlin",
+    "country": "Germany",
+    "totalOrders": 62,
+    "totalRevenue": 10540.80,
+    "totalCustomers": 48,
+    "avgOrderValue": 170.01,
+    "growthRate": 6.1,
+    "topCategory": "Outdoor"
+  },
+  {
+    "regionId": "geo-007",
+    "city": "Tokyo",
+    "state": "Tokyo",
+    "country": "Japan",
+    "totalOrders": 55,
+    "totalRevenue": 12890.30,
+    "totalCustomers": 42,
+    "avgOrderValue": 234.36,
+    "growthRate": 18.2,
+    "topCategory": "Beauty"
+  }
+]

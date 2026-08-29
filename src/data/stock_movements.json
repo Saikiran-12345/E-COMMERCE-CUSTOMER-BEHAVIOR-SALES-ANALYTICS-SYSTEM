@@ -1,0 +1,74 @@
+[
+  {
+    "movementId": "mov-001",
+    "productId": "prod-001",
+    "productName": "Ergonomic Mechanical Keyboard",
+    "type": "RESTOCK",
+    "quantity": 50,
+    "previousStock": 25,
+    "newStock": 75,
+    "reason": "Restocked from TechParts Global (PO-001)",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-01T09:30:00Z"
+  },
+  {
+    "movementId": "mov-002",
+    "productId": "prod-002",
+    "productName": "Ultra-Wide Gaming Monitor",
+    "type": "SALE",
+    "quantity": -2,
+    "previousStock": 15,
+    "newStock": 13,
+    "reason": "Sold 2 units in Order ord-003",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-03T11:20:00Z"
+  },
+  {
+    "movementId": "mov-003",
+    "productId": "prod-003",
+    "productName": "Wireless Noise-Canceling Headphones",
+    "type": "RETURN",
+    "quantity": 1,
+    "previousStock": 40,
+    "newStock": 41,
+    "reason": "Defective return from customer Alice Johnson (ret-001)",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-05T14:45:00Z"
+  },
+  {
+    "movementId": "mov-004",
+    "productId": "prod-003",
+    "productName": "Wireless Noise-Canceling Headphones",
+    "type": "DAMAGE",
+    "quantity": -1,
+    "previousStock": 41,
+    "newStock": 40,
+    "reason": "Discarded defective item (hardware noise issue confirmed)",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-06T11:15:00Z"
+  },
+  {
+    "movementId": "mov-005",
+    "productId": "prod-007",
+    "productName": "Smart Fitness Watch",
+    "type": "ADJUSTMENT",
+    "quantity": -3,
+    "previousStock": 80,
+    "newStock": 77,
+    "reason": "Inventory count correction — physical stock mismatch",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-15T16:00:00Z"
+  },
+  {
+    "movementId": "mov-006",
+    "productId": "prod-009",
+    "productName": "Waterproof Backpack",
+    "type": "RESTOCK",
+    "quantity": 100,
+    "previousStock": 12,
+    "newStock": 112,
+    "reason": "Regular bulk order restocking (PO-002)",
+    "createdBy": "admin@example.com",
+    "timestamp": "2024-08-20T10:00:00Z"
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "taskId": "task-001",
+    "customerId": "cust-001",
+    "title": "Refund confirmation callback",
+    "description": "Call Alice Johnson to confirm refund of $199.99 went through to her bank and verify she received the email invoice.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "dueDate": "2024-08-08T17:00:00Z",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-06T12:00:00Z",
+    "completedAt": "2024-08-07T14:20:00Z"
+  },
+  {
+    "taskId": "task-002",
+    "customerId": "cust-003",
+    "title": "Process replacement size shoe",
+    "description": "Charlie Brown's return is received. Once checked, ship a size 10.5 of Running Shoes. Use expedited shipping.",
+    "status": "IN_PROGRESS",
+    "priority": "HIGH",
+    "dueDate": "2024-08-25T12:00:00Z",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-19T09:00:00Z"
+  },
+  {
+    "taskId": "task-003",
+    "customerId": "cust-005",
+    "title": "Email discount coupon to Emma",
+    "description": "Send a 10% off coupon for next purchase to Emma Watson as goodwill for the handbag color variance complaint.",
+    "status": "TODO",
+    "priority": "MEDIUM",
+    "dueDate": "2024-09-02T18:00:00Z",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-28T10:00:00Z"
+  },
+  {
+    "taskId": "task-004",
+    "customerId": "cust-006",
+    "title": "VIP birthday welcome call",
+    "description": "Call Frank Miller to wish him a happy birthday and offer a custom VIP gift box options.",
+    "status": "TODO",
+    "priority": "LOW",
+    "dueDate": "2024-09-05T12:00:00Z",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-08-25T11:00:00Z"
+  },
+  {
+    "taskId": "task-005",
+    "customerId": "cust-002",
+    "title": "Follow up on office chair coupon",
+    "description": "Send a reminder email about the Ergonomic Office Chair discount coupon VIP15 before it expires.",
+    "status": "DONE",
+    "priority": "MEDIUM",
+    "dueDate": "2024-09-28T17:00:00Z",
+    "createdBy": "admin@example.com",
+    "createdAt": "2024-09-25T10:00:00Z",
+    "completedAt": "2024-09-26T15:10:00Z"
+  }
+]

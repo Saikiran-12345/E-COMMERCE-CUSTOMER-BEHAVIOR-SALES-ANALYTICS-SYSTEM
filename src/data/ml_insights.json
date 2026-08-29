@@ -1,0 +1,856 @@
+{
+  "forecasts": [
+    {
+      "date": "2026-09",
+      "predictedRevenue": 11843.17,
+      "expectedTrend": "STABLE"
+    },
+    {
+      "date": "2026-10",
+      "predictedRevenue": 11954.2,
+      "expectedTrend": "STABLE"
+    },
+    {
+      "date": "2026-11",
+      "predictedRevenue": 12065.23,
+      "expectedTrend": "STABLE"
+    },
+    {
+      "date": "2026-12",
+      "predictedRevenue": 12176.26,
+      "expectedTrend": "STABLE"
+    },
+    {
+      "date": "2027-01",
+      "predictedRevenue": 12287.29,
+      "expectedTrend": "STABLE"
+    },
+    {
+      "date": "2027-02",
+      "predictedRevenue": 12398.33,
+      "expectedTrend": "STABLE"
+    }
+  ],
+  "segments": [
+    {
+      "name": "ML_HIGH_VALUE",
+      "count": 45,
+      "avgSpending": 2441.2302222222224,
+      "avgOrders": 17.822222222222223
+    },
+    {
+      "name": "ML_INACTIVE",
+      "count": 29,
+      "avgSpending": 520.1686206896552,
+      "avgOrders": 5.0
+    },
+    {
+      "name": "ML_REGULAR",
+      "count": 26,
+      "avgSpending": 698.1680769230769,
+      "avgOrders": 6.769230769230769
+    }
+  ],
+  "customers": [
+    {
+      "customerId": "cust-1",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 103,
+      "frequency": 1,
+      "monetary": 93.99
+    },
+    {
+      "customerId": "cust-2",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 93,
+      "frequency": 5,
+      "monetary": 129.75
+    },
+    {
+      "customerId": "cust-3",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 15,
+      "frequency": 10,
+      "monetary": 821.13
+    },
+    {
+      "customerId": "cust-4",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 107,
+      "frequency": 7,
+      "monetary": 939.28
+    },
+    {
+      "customerId": "cust-5",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 72,
+      "frequency": 9,
+      "monetary": 1282.74
+    },
+    {
+      "customerId": "cust-6",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 21,
+      "frequency": 7,
+      "monetary": 808.98
+    },
+    {
+      "customerId": "cust-7",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 103,
+      "frequency": 9,
+      "monetary": 905.41
+    },
+    {
+      "customerId": "cust-8",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 122,
+      "frequency": 8,
+      "monetary": 956.17
+    },
+    {
+      "customerId": "cust-9",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 75,
+      "frequency": 12,
+      "monetary": 1520.22
+    },
+    {
+      "customerId": "cust-10",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 88,
+      "frequency": 2,
+      "monetary": 69.11
+    },
+    {
+      "customerId": "cust-11",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 117,
+      "frequency": 1,
+      "monetary": 86.54
+    },
+    {
+      "customerId": "cust-12",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 100,
+      "frequency": 16,
+      "monetary": 1017.42
+    },
+    {
+      "customerId": "cust-13",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 104,
+      "frequency": 23,
+      "monetary": 3785.0
+    },
+    {
+      "customerId": "cust-14",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 152,
+      "frequency": 23,
+      "monetary": 2407.04
+    },
+    {
+      "customerId": "cust-15",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 131,
+      "frequency": 24,
+      "monetary": 4728.39
+    },
+    {
+      "customerId": "cust-16",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 150,
+      "frequency": 5,
+      "monetary": 458.94
+    },
+    {
+      "customerId": "cust-17",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 53,
+      "frequency": 3,
+      "monetary": 500.87
+    },
+    {
+      "customerId": "cust-18",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 2,
+      "frequency": 12,
+      "monetary": 1964.43
+    },
+    {
+      "customerId": "cust-19",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 88,
+      "frequency": 8,
+      "monetary": 377.03
+    },
+    {
+      "customerId": "cust-20",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 158,
+      "frequency": 22,
+      "monetary": 2452.47
+    },
+    {
+      "customerId": "cust-21",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 38,
+      "frequency": 3,
+      "monetary": 435.74
+    },
+    {
+      "customerId": "cust-22",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 130,
+      "frequency": 1,
+      "monetary": 174.5
+    },
+    {
+      "customerId": "cust-23",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 21,
+      "frequency": 3,
+      "monetary": 236.02
+    },
+    {
+      "customerId": "cust-24",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 161,
+      "frequency": 5,
+      "monetary": 298.22
+    },
+    {
+      "customerId": "cust-25",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 58,
+      "frequency": 15,
+      "monetary": 2220.1
+    },
+    {
+      "customerId": "cust-26",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 22,
+      "frequency": 14,
+      "monetary": 2319.94
+    },
+    {
+      "customerId": "cust-27",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 89,
+      "frequency": 3,
+      "monetary": 248.28
+    },
+    {
+      "customerId": "cust-28",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 49,
+      "frequency": 1,
+      "monetary": 37.31
+    },
+    {
+      "customerId": "cust-29",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 59,
+      "frequency": 5,
+      "monetary": 946.47
+    },
+    {
+      "customerId": "cust-30",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 170,
+      "frequency": 23,
+      "monetary": 2105.95
+    },
+    {
+      "customerId": "cust-31",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 15,
+      "frequency": 14,
+      "monetary": 1584.73
+    },
+    {
+      "customerId": "cust-32",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 175,
+      "frequency": 7,
+      "monetary": 1195.51
+    },
+    {
+      "customerId": "cust-33",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 51,
+      "frequency": 9,
+      "monetary": 1274.62
+    },
+    {
+      "customerId": "cust-34",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 108,
+      "frequency": 15,
+      "monetary": 2285.08
+    },
+    {
+      "customerId": "cust-35",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 55,
+      "frequency": 15,
+      "monetary": 864.49
+    },
+    {
+      "customerId": "cust-36",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 64,
+      "frequency": 10,
+      "monetary": 1174.61
+    },
+    {
+      "customerId": "cust-37",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 131,
+      "frequency": 13,
+      "monetary": 1888.14
+    },
+    {
+      "customerId": "cust-38",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 51,
+      "frequency": 19,
+      "monetary": 1161.64
+    },
+    {
+      "customerId": "cust-39",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 135,
+      "frequency": 7,
+      "monetary": 360.44
+    },
+    {
+      "customerId": "cust-40",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 21,
+      "frequency": 17,
+      "monetary": 3345.44
+    },
+    {
+      "customerId": "cust-41",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 73,
+      "frequency": 20,
+      "monetary": 2259.89
+    },
+    {
+      "customerId": "cust-42",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 167,
+      "frequency": 4,
+      "monetary": 267.8
+    },
+    {
+      "customerId": "cust-43",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 18,
+      "frequency": 5,
+      "monetary": 996.63
+    },
+    {
+      "customerId": "cust-44",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 132,
+      "frequency": 23,
+      "monetary": 4456.84
+    },
+    {
+      "customerId": "cust-45",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 89,
+      "frequency": 7,
+      "monetary": 843.45
+    },
+    {
+      "customerId": "cust-46",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 60,
+      "frequency": 13,
+      "monetary": 2325.37
+    },
+    {
+      "customerId": "cust-47",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 14,
+      "frequency": 15,
+      "monetary": 809.51
+    },
+    {
+      "customerId": "cust-48",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 9,
+      "frequency": 11,
+      "monetary": 772.17
+    },
+    {
+      "customerId": "cust-49",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 90,
+      "frequency": 4,
+      "monetary": 584.26
+    },
+    {
+      "customerId": "cust-50",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 53,
+      "frequency": 13,
+      "monetary": 2241.19
+    },
+    {
+      "customerId": "cust-51",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 130,
+      "frequency": 7,
+      "monetary": 1218.97
+    },
+    {
+      "customerId": "cust-52",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 84,
+      "frequency": 19,
+      "monetary": 1763.42
+    },
+    {
+      "customerId": "cust-53",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 92,
+      "frequency": 22,
+      "monetary": 3955.57
+    },
+    {
+      "customerId": "cust-54",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 111,
+      "frequency": 2,
+      "monetary": 346.33
+    },
+    {
+      "customerId": "cust-55",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 172,
+      "frequency": 10,
+      "monetary": 1884.14
+    },
+    {
+      "customerId": "cust-56",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 8,
+      "frequency": 13,
+      "monetary": 2097.7
+    },
+    {
+      "customerId": "cust-57",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 175,
+      "frequency": 21,
+      "monetary": 2948.78
+    },
+    {
+      "customerId": "cust-58",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 35,
+      "frequency": 6,
+      "monetary": 747.14
+    },
+    {
+      "customerId": "cust-59",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 81,
+      "frequency": 12,
+      "monetary": 1044.13
+    },
+    {
+      "customerId": "cust-60",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 164,
+      "frequency": 12,
+      "monetary": 2270.69
+    },
+    {
+      "customerId": "cust-61",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 50,
+      "frequency": 20,
+      "monetary": 3905.19
+    },
+    {
+      "customerId": "cust-62",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 104,
+      "frequency": 11,
+      "monetary": 782.16
+    },
+    {
+      "customerId": "cust-63",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 132,
+      "frequency": 23,
+      "monetary": 1724.21
+    },
+    {
+      "customerId": "cust-64",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 2,
+      "frequency": 7,
+      "monetary": 751.87
+    },
+    {
+      "customerId": "cust-65",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 134,
+      "frequency": 1,
+      "monetary": 100.72
+    },
+    {
+      "customerId": "cust-66",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 54,
+      "frequency": 1,
+      "monetary": 199.0
+    },
+    {
+      "customerId": "cust-67",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 106,
+      "frequency": 20,
+      "monetary": 1033.33
+    },
+    {
+      "customerId": "cust-68",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 4,
+      "frequency": 13,
+      "monetary": 302.3
+    },
+    {
+      "customerId": "cust-69",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 54,
+      "frequency": 9,
+      "monetary": 980.11
+    },
+    {
+      "customerId": "cust-70",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 146,
+      "frequency": 3,
+      "monetary": 156.56
+    },
+    {
+      "customerId": "cust-71",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 44,
+      "frequency": 7,
+      "monetary": 601.75
+    },
+    {
+      "customerId": "cust-72",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 162,
+      "frequency": 6,
+      "monetary": 923.7
+    },
+    {
+      "customerId": "cust-73",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 14,
+      "frequency": 8,
+      "monetary": 1198.15
+    },
+    {
+      "customerId": "cust-74",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 95,
+      "frequency": 9,
+      "monetary": 679.06
+    },
+    {
+      "customerId": "cust-75",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 48,
+      "frequency": 5,
+      "monetary": 588.29
+    },
+    {
+      "customerId": "cust-76",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 15,
+      "frequency": 1,
+      "monetary": 111.59
+    },
+    {
+      "customerId": "cust-77",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 40,
+      "frequency": 19,
+      "monetary": 2556.26
+    },
+    {
+      "customerId": "cust-78",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 82,
+      "frequency": 10,
+      "monetary": 650.83
+    },
+    {
+      "customerId": "cust-79",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 111,
+      "frequency": 12,
+      "monetary": 1514.12
+    },
+    {
+      "customerId": "cust-80",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 53,
+      "frequency": 24,
+      "monetary": 4708.82
+    },
+    {
+      "customerId": "cust-81",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 24,
+      "frequency": 15,
+      "monetary": 1614.2
+    },
+    {
+      "customerId": "cust-82",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 154,
+      "frequency": 22,
+      "monetary": 4028.15
+    },
+    {
+      "customerId": "cust-83",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 124,
+      "frequency": 24,
+      "monetary": 2356.58
+    },
+    {
+      "customerId": "cust-84",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 41,
+      "frequency": 9,
+      "monetary": 747.13
+    },
+    {
+      "customerId": "cust-85",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 157,
+      "frequency": 20,
+      "monetary": 2722.37
+    },
+    {
+      "customerId": "cust-86",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 15,
+      "frequency": 17,
+      "monetary": 2386.91
+    },
+    {
+      "customerId": "cust-87",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "LOW",
+      "recency": 45,
+      "frequency": 17,
+      "monetary": 2984.35
+    },
+    {
+      "customerId": "cust-88",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 65,
+      "frequency": 20,
+      "monetary": 1228.67
+    },
+    {
+      "customerId": "cust-89",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 89,
+      "frequency": 12,
+      "monetary": 1318.26
+    },
+    {
+      "customerId": "cust-90",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "MEDIUM",
+      "recency": 71,
+      "frequency": 7,
+      "monetary": 860.73
+    },
+    {
+      "customerId": "cust-91",
+      "mlSegment": "ML_REGULAR",
+      "churnRisk": "LOW",
+      "recency": 9,
+      "frequency": 2,
+      "monetary": 316.68
+    },
+    {
+      "customerId": "cust-92",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "MEDIUM",
+      "recency": 88,
+      "frequency": 3,
+      "monetary": 83.55
+    },
+    {
+      "customerId": "cust-93",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 129,
+      "frequency": 17,
+      "monetary": 3383.32
+    },
+    {
+      "customerId": "cust-94",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 136,
+      "frequency": 5,
+      "monetary": 522.95
+    },
+    {
+      "customerId": "cust-95",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 63,
+      "frequency": 17,
+      "monetary": 1195.45
+    },
+    {
+      "customerId": "cust-96",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 139,
+      "frequency": 24,
+      "monetary": 4296.69
+    },
+    {
+      "customerId": "cust-97",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "MEDIUM",
+      "recency": 81,
+      "frequency": 17,
+      "monetary": 2628.02
+    },
+    {
+      "customerId": "cust-98",
+      "mlSegment": "ML_HIGH_VALUE",
+      "churnRisk": "HIGH",
+      "recency": 136,
+      "frequency": 17,
+      "monetary": 3256.4
+    },
+    {
+      "customerId": "cust-99",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 163,
+      "frequency": 2,
+      "monetary": 159.07
+    },
+    {
+      "customerId": "cust-100",
+      "mlSegment": "ML_INACTIVE",
+      "churnRisk": "HIGH",
+      "recency": 163,
+      "frequency": 2,
+      "monetary": 239.0
+    }
+  ]
+}

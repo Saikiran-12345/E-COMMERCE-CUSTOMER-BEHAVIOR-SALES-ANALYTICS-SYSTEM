@@ -1,0 +1,212 @@
+[
+  {
+    "activityId": "act-1",
+    "customerId": "cust-1",
+    "customerName": "John Doe",
+    "productId": "prod-106",
+    "productName": "Classic Denim Jacket",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-20T10:15:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-2",
+    "customerId": "cust-1",
+    "customerName": "John Doe",
+    "productId": "prod-106",
+    "productName": "Classic Denim Jacket",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-20T10:16:30Z",
+    "cartValue": 89.00
+  },
+  {
+    "activityId": "act-3",
+    "customerId": "cust-1",
+    "customerName": "John Doe",
+    "productId": "prod-106",
+    "productName": "Classic Denim Jacket",
+    "activityType": "PURCHASE",
+    "timestamp": "2026-08-20T10:20:00Z",
+    "cartValue": 89.00
+  },
+  {
+    "activityId": "act-4",
+    "customerId": "cust-2",
+    "customerName": "Jane Smith",
+    "productId": "prod-102",
+    "productName": "Super Ultra Laptop 15",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-25T14:30:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-5",
+    "customerId": "cust-2",
+    "customerName": "Jane Smith",
+    "productId": "prod-102",
+    "productName": "Super Ultra Laptop 15",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-25T14:32:00Z",
+    "cartValue": 1299.00
+  },
+  {
+    "activityId": "act-6",
+    "customerId": "cust-2",
+    "customerName": "Jane Smith",
+    "productId": "prod-102",
+    "productName": "Super Ultra Laptop 15",
+    "activityType": "PURCHASE",
+    "timestamp": "2026-08-25T14:40:00Z",
+    "cartValue": 1299.00
+  },
+  {
+    "activityId": "act-7",
+    "customerId": "cust-3",
+    "customerName": "Robert Johnson",
+    "productId": "prod-105",
+    "productName": "Multi-Device Charging Hub",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-26T09:00:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-8",
+    "customerId": "cust-3",
+    "customerName": "Robert Johnson",
+    "productId": "prod-105",
+    "productName": "Multi-Device Charging Hub",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-26T09:02:00Z",
+    "cartValue": 49.00
+  },
+  {
+    "activityId": "act-9",
+    "customerId": "cust-3",
+    "customerName": "Robert Johnson",
+    "productId": "prod-105",
+    "productName": "Multi-Device Charging Hub",
+    "activityType": "REMOVE_FROM_CART",
+    "timestamp": "2026-08-26T09:05:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-10",
+    "customerId": "cust-3",
+    "customerName": "Robert Johnson",
+    "productId": "prod-120",
+    "productName": "Mystery Thriller Novel",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-26T09:06:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-11",
+    "customerId": "cust-5",
+    "customerName": "Michael Brown",
+    "productId": "prod-107",
+    "productName": "Air-Cushioned Running Shoes",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-18T16:00:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-12",
+    "customerId": "cust-5",
+    "customerName": "Michael Brown",
+    "productId": "prod-107",
+    "productName": "Air-Cushioned Running Shoes",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-18T16:05:00Z",
+    "cartValue": 120.00
+  },
+  {
+    "activityId": "act-13",
+    "customerId": "cust-5",
+    "customerName": "Michael Brown",
+    "productId": "prod-107",
+    "productName": "Air-Cushioned Running Shoes",
+    "activityType": "ABANDON",
+    "timestamp": "2026-08-18T17:00:00Z",
+    "cartValue": 120.00
+  },
+  {
+    "activityId": "act-14",
+    "customerId": "cust-6",
+    "customerName": "Linda Taylor",
+    "productId": "prod-123",
+    "productName": "Mindfulness & Self-Help Guide",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-27T11:00:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-15",
+    "customerId": "cust-6",
+    "customerName": "Linda Taylor",
+    "productId": "prod-123",
+    "productName": "Mindfulness & Self-Help Guide",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-27T11:02:00Z",
+    "cartValue": 18.99
+  },
+  {
+    "activityId": "act-16",
+    "customerId": "cust-6",
+    "customerName": "Linda Taylor",
+    "productId": "prod-123",
+    "productName": "Mindfulness & Self-Help Guide",
+    "activityType": "PURCHASE",
+    "timestamp": "2026-08-27T11:05:00Z",
+    "cartValue": 18.99
+  },
+  {
+    "activityId": "act-17",
+    "customerId": "cust-15",
+    "customerName": "Charles Martin",
+    "productId": "prod-112",
+    "productName": "Digital XL Air Fryer",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-28T18:12:00Z",
+    "cartValue": 0
+  },
+  {
+    "activityId": "act-18",
+    "customerId": "cust-15",
+    "customerName": "Charles Martin",
+    "productId": "prod-112",
+    "productName": "Digital XL Air Fryer",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-28T18:14:00Z",
+    "cartValue": 149.00
+  },
+  {
+    "activityId": "act-19",
+    "customerId": "cust-15",
+    "customerName": "Charles Martin",
+    "productId": "prod-115",
+    "productName": "Personal Size High-Speed Blender",
+    "activityType": "VIEW",
+    "timestamp": "2026-08-28T18:15:00Z",
+    "cartValue": 149.00
+  },
+  {
+    "activityId": "act-20",
+    "customerId": "cust-15",
+    "customerName": "Charles Martin",
+    "productId": "prod-115",
+    "productName": "Personal Size High-Speed Blender",
+    "activityType": "ADD_TO_CART",
+    "timestamp": "2026-08-28T18:16:00Z",
+    "cartValue": 188.00
+  },
+  {
+    "activityId": "act-21",
+    "customerId": "cust-15",
+    "customerName": "Charles Martin",
+    "productId": "prod-112",
+    "productName": "Digital XL Air Fryer",
+    "activityType": "ABANDON",
+    "timestamp": "2026-08-28T19:00:00Z",
+    "cartValue": 188.00
+  }
+]

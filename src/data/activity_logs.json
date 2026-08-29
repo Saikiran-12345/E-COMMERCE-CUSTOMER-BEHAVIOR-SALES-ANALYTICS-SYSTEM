@@ -1,0 +1,23 @@
+[
+  {
+    "logId": "log-1",
+    "user": "admin@example.com",
+    "action": "LOGIN",
+    "details": "User logged in successfully from demo interface.",
+    "timestamp": "2026-08-29T10:00:00Z"
+  },
+  {
+    "logId": "log-2",
+    "user": "admin@example.com",
+    "action": "PRODUCT_CREATE",
+    "details": "Created new product 'Waterproof 4-Person Camping Tent' under Sports & Outdoors.",
+    "timestamp": "2026-08-29T10:15:00Z"
+  },
+  {
+    "logId": "log-3",
+    "user": "admin@example.com",
+    "action": "SETTINGS_UPDATE",
+    "details": "Changed currency symbol to '$' and updated alerts preference.",
+    "timestamp": "2026-08-29T10:20:00Z"
+  }
+]

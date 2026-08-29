@@ -1,0 +1,50 @@
+[
+  {
+    "anomalyId": "anom-001",
+    "detectedAt": "2024-08-01T23:59:59Z",
+    "metric": "Daily Order Count",
+    "expectedValue": 25,
+    "actualValue": 104,
+    "deviation": 4.16,
+    "severity": "HIGH",
+    "description": "Daily orders surged to 104, exceeding the expected standard deviation threshold of 25. Likely triggered by Summer Flash Sale 2024.",
+    "isAcknowledged": true,
+    "acknowledgedBy": "admin@example.com",
+    "acknowledgedAt": "2024-08-02T09:15:00Z"
+  },
+  {
+    "anomalyId": "anom-002",
+    "detectedAt": "2024-08-15T08:00:00Z",
+    "metric": "Hourly Cart Abandonment Rate",
+    "expectedValue": 68.5,
+    "actualValue": 94.2,
+    "deviation": 1.37,
+    "severity": "MEDIUM",
+    "description": "Cart abandonment rate rose to 94.2% between 08:00 and 09:00, deviating from historical average. Checked checkout payment gateway status: no errors reported.",
+    "isAcknowledged": false
+  },
+  {
+    "anomalyId": "anom-003",
+    "detectedAt": "2024-08-20T12:00:00Z",
+    "metric": "Category Revenue (Home & Garden)",
+    "expectedValue": 1500.00,
+    "actualValue": 120.00,
+    "deviation": -0.92,
+    "severity": "HIGH",
+    "description": "Revenue for Home & Garden dropped 92% compared to typical Tuesday midday patterns. Re-indexed category status and verified inventory listings.",
+    "isAcknowledged": true,
+    "acknowledgedBy": "admin@example.com",
+    "acknowledgedAt": "2024-08-20T14:00:00Z"
+  },
+  {
+    "anomalyId": "anom-004",
+    "detectedAt": "2024-08-28T18:30:00Z",
+    "metric": "Average Order Value",
+    "expectedValue": 182.50,
+    "actualValue": 1250.00,
+    "deviation": 6.84,
+    "severity": "CRITICAL",
+    "description": "Average order value spiked to $1,250.00 due to multiple bulk enterprise purchases of office furniture in a single hour.",
+    "isAcknowledged": false
+  }
+]
