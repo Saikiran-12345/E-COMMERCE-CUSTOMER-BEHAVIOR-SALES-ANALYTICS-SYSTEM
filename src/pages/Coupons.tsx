@@ -67,7 +67,7 @@ export const Coupons: React.FC = () => {
   };
 
   const columns = [
-    { key: 'code', header: 'Coupon Code', sortable: true, render: (row: Coupon) => <strong style={{ color: '#4f46e5' }}>{row.code}</strong> },
+    { key: 'code', header: 'Coupon Code', sortable: true, render: (row: Coupon) => <strong style={{ color: '#10b981' }}>{row.code}</strong> },
     { key: 'type', header: 'Discount Type', sortable: true },
     {
       key: 'value',
@@ -121,7 +121,7 @@ export const Coupons: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Tag size={26} color="#4f46e5" />
+        <Tag size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Coupon & Promotion Incentives
         </h1>
@@ -133,7 +133,7 @@ export const Coupons: React.FC = () => {
         gap: '1rem', marginBottom: '1.5rem'
       }}>
         {[
-          { title: 'Active Promotional Codes', value: activeCount, icon: <Key size={20} color="#4f46e5" /> },
+          { title: 'Active Promotional Codes', value: activeCount, icon: <Key size={20} color="#10b981" /> },
           { title: 'Discount Budget Given', value: `$${totalDiscount.toFixed(2)}`, icon: <DollarSign size={20} color="#ef4444" /> },
           { title: 'Attributed Coupon Revenue', value: `$${totalRevenue.toFixed(2)}`, icon: <DollarSign size={20} color="#10b981" /> },
           { title: 'Total Redemptions Logged', value: coupons.reduce((acc, c) => acc + c.currentUsageCount, 0).toLocaleString(), icon: <Tag size={20} color="#f59e0b" /> }
@@ -348,7 +348,7 @@ export const Coupons: React.FC = () => {
             <button
               type="submit"
               style={{
-                backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                 padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                 marginTop: '0.5rem'
               }}

@@ -62,7 +62,7 @@ export const Login: React.FC<LoginProps> = ({ onLogin }) => {
             style={{
               width: '48px',
               height: '48px',
-              backgroundColor: '#4f46e5',
+              backgroundColor: '#10b981',
               color: '#ffffff',
               borderRadius: '12px',
               display: 'inline-flex',
@@ -212,7 +212,7 @@ export const Login: React.FC<LoginProps> = ({ onLogin }) => {
             disabled={isLoading}
             style={{
               width: '100%',
-              backgroundColor: '#4f46e5',
+              backgroundColor: '#10b981',
               color: '#ffffff',
               border: 'none',
               padding: '0.8rem',
@@ -225,8 +225,8 @@ export const Login: React.FC<LoginProps> = ({ onLogin }) => {
               transition: 'background-color 0.2s',
               marginBottom: '1.5rem'
             }}
-            onMouseOver={(e) => { if (!isLoading) e.currentTarget.style.backgroundColor = '#4338ca'; }}
-            onMouseOut={(e) => { if (!isLoading) e.currentTarget.style.backgroundColor = '#4f46e5'; }}
+            onMouseOver={(e) => { if (!isLoading) e.currentTarget.style.backgroundColor = '#047857'; }}
+            onMouseOut={(e) => { if (!isLoading) e.currentTarget.style.backgroundColor = '#10b981'; }}
           >
             {isLoading ? 'Signing in...' : 'Sign In'}
           </button>
@@ -249,7 +249,7 @@ export const Login: React.FC<LoginProps> = ({ onLogin }) => {
             style={{
               background: 'none',
               border: 'none',
-              color: '#4f46e5',
+              color: '#10b981',
               fontSize: '0.85rem',
               fontWeight: '600',
               cursor: 'pointer',

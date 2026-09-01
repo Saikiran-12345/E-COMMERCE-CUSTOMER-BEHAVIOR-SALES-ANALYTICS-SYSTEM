@@ -56,7 +56,7 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
         <button
           onClick={onAction}
           style={{
-            backgroundColor: '#4f46e5',
+            backgroundColor: '#10b981',
             color: '#ffffff',
             border: 'none',
             borderRadius: '8px',
@@ -67,8 +67,8 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
             boxShadow: 'var(--shadow-sm, 0 1px 2px 0 rgb(0 0 0 / 0.05))',
             transition: 'background-color 0.15s'
           }}
-          onMouseOver={(e) => e.currentTarget.style.backgroundColor = '#4338ca'}
-          onMouseOut={(e) => e.currentTarget.style.backgroundColor = '#4f46e5'}
+          onMouseOver={(e) => e.currentTarget.style.backgroundColor = '#047857'}
+          onMouseOut={(e) => e.currentTarget.style.backgroundColor = '#10b981'}
         >
           {actionText}
         </button>

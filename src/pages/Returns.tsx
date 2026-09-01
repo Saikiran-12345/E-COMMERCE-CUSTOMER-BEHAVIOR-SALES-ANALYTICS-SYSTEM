@@ -62,7 +62,7 @@ export const Returns: React.FC = () => {
               <button
                 onClick={() => handleAction(row.returnId, 'APPROVED')}
                 style={{
-                  backgroundColor: '#3b82f6', color: '#fff', border: 'none',
+                  backgroundColor: '#10b981', color: '#fff', border: 'none',
                   borderRadius: '4px', padding: '0.2rem 0.5rem', fontSize: '0.75rem', cursor: 'pointer'
                 }}
               >
@@ -107,7 +107,7 @@ export const Returns: React.FC = () => {
   ];
 
   // Reasons chart configuration
-  const COLORS = ['#ef4444', '#f59e0b', '#3b82f6', '#10b981', '#a855f7', '#6b7280'];
+  const COLORS = ['#ef4444', '#f59e0b', '#10b981', '#10b981', '#a855f7', '#6b7280'];
   const chartData = metrics ? Object.entries(metrics.reasonsMap).map(([key, val]) => ({
     name: key.replace('_', ' '),
     value: val
@@ -116,7 +116,7 @@ export const Returns: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <RefreshCcw size={26} color="#4f46e5" />
+        <RefreshCcw size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Returns & Reverse Logistics
         </h1>
@@ -129,7 +129,7 @@ export const Returns: React.FC = () => {
           gap: '1rem', marginBottom: '1.5rem'
         }}>
           {[
-            { title: 'Total Return Requests', value: metrics.totalRequests, icon: <ClipboardList size={20} color="#4f46e5" /> },
+            { title: 'Total Return Requests', value: metrics.totalRequests, icon: <ClipboardList size={20} color="#10b981" /> },
             { title: 'Total Refunded Outflow', value: `$${metrics.refundedTotal.toFixed(2)}`, icon: <DollarSign size={20} color="#ef4444" /> },
             { title: 'Restocking Fee Yield', value: `$${metrics.restockingFees.toFixed(2)}`, icon: <CheckCircle size={20} color="#10b981" /> },
             { title: 'Overall Return Rate', value: `${metrics.overallReturnRate.toFixed(2)}%`, icon: <Tag size={20} color="#f59e0b" /> }
@@ -202,7 +202,7 @@ export const Returns: React.FC = () => {
               borderRadius: '12px', padding: '1.25rem'
             }}>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Award size={18} color="#4f46e5" /> Top Return Drivers
+                <Award size={18} color="#10b981" /> Top Return Drivers
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
                 {metrics.topReturnedProducts.map((p: any, idx: number) => (

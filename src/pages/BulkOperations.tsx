@@ -107,7 +107,7 @@ export const BulkOperations: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Layers size={26} color="#4f46e5" />
+        <Layers size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Bulk Operations & Adjustments Manager
         </h1>
@@ -199,7 +199,7 @@ export const BulkOperations: React.FC = () => {
               <strong>Execution Target Scope:</strong>
               <div style={{ marginTop: '0.25rem', display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
                 <span>Matching Items:</span>
-                <span style={{ fontWeight: 700, color: '#4f46e5' }}>{targetProducts.length} items</span>
+                <span style={{ fontWeight: 700, color: '#10b981' }}>{targetProducts.length} items</span>
               </div>
             </div>
 
@@ -207,7 +207,7 @@ export const BulkOperations: React.FC = () => {
               type="submit"
               disabled={targetProducts.length === 0}
               style={{
-                backgroundColor: targetProducts.length === 0 ? '#cbd5e1' : '#4f46e5',
+                backgroundColor: targetProducts.length === 0 ? '#cbd5e1' : '#10b981',
                 color: '#ffffff', border: 'none', borderRadius: '8px',
                 padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600,
                 cursor: targetProducts.length === 0 ? 'not-allowed' : 'pointer',
@@ -225,7 +225,7 @@ export const BulkOperations: React.FC = () => {
           borderRadius: '12px', padding: '1.25rem'
         }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <History size={18} color="#4f46e5" /> Bulk Operations Audit History
+            <History size={18} color="#10b981" /> Bulk Operations Audit History
           </h2>
           <DataTable
             data={history}

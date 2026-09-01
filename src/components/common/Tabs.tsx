@@ -39,15 +39,15 @@ export const Tabs: React.FC<TabsProps> = ({
     if (variant === 'underline') {
       return {
         ...base,
-        borderBottom: isActive ? '2px solid #4f46e5' : '2px solid transparent',
-        color: isActive ? '#4f46e5' : 'var(--text-muted, #64748b)',
+        borderBottom: isActive ? '2px solid #10b981' : '2px solid transparent',
+        color: isActive ? '#10b981' : 'var(--text-muted, #64748b)',
         marginBottom: '-1px'
       };
     } else {
       return {
         ...base,
         borderRadius: '8px',
-        backgroundColor: isActive ? '#4f46e5' : 'transparent',
+        backgroundColor: isActive ? '#10b981' : 'transparent',
         color: isActive ? '#ffffff' : 'var(--text-muted, #64748b)'
       };
     }
@@ -75,7 +75,7 @@ export const Tabs: React.FC<TabsProps> = ({
             onClick={() => onChange(tab.id)}
             style={getTabStyle(isActive)}
             onFocus={(e) => {
-              e.currentTarget.style.outline = '2px solid #4f46e5';
+              e.currentTarget.style.outline = '2px solid #10b981';
               e.currentTarget.style.outlineOffset = '-2px';
             }}
             onBlur={(e) => {

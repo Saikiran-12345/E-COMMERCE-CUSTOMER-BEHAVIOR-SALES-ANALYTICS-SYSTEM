@@ -18,7 +18,7 @@ import { customerService } from '../services/customerService';
 import { mlService } from '../services/mlService';
 import { Badge } from '../components/common/Badge';
 
-const COLORS = ['#3b82f6', '#94a3b8', '#a855f7', '#22c55e', '#ef4444']; // NEW, REGULAR, LOYAL, HIGH_VALUE, INACTIVE
+const COLORS = ['#10b981', '#94a3b8', '#a855f7', '#22c55e', '#ef4444']; // NEW, REGULAR, LOYAL, HIGH_VALUE, INACTIVE
 
 export const CustomerBehavior: React.FC = () => {
   const [segmentData, setSegmentData] = useState<any[]>([]);
@@ -111,7 +111,7 @@ export const CustomerBehavior: React.FC = () => {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Brain size={26} color="#4f46e5" />
+          <Brain size={26} color="#10b981" />
           <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
             Customer Behavior Analysis
           </h1>
@@ -124,7 +124,7 @@ export const CustomerBehavior: React.FC = () => {
             style={{
               padding: '0.5rem 1.1rem',
               border: 'none',
-              backgroundColor: segmentMode === 'RULE' ? '#4f46e5' : 'var(--card-bg, #ffffff)',
+              backgroundColor: segmentMode === 'RULE' ? '#10b981' : 'var(--card-bg, #ffffff)',
               color: segmentMode === 'RULE' ? '#ffffff' : 'var(--text-main, #334155)',
               fontSize: '0.85rem',
               fontWeight: '600',
@@ -210,7 +210,7 @@ export const CustomerBehavior: React.FC = () => {
                 <YAxis stroke="var(--text-muted, #64748b)" fontSize={12} />
                 <Tooltip formatter={(value) => [`$${value}`, 'Avg Spending']} />
                 <Legend />
-                <Bar dataKey="avgSpending" fill="#4f46e5" radius={[4, 4, 0, 0]} name="Avg Spend ($)" />
+                <Bar dataKey="avgSpending" fill="#10b981" radius={[4, 4, 0, 0]} name="Avg Spend ($)" />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -262,7 +262,7 @@ export const CustomerBehavior: React.FC = () => {
                 key={idx}
                 style={{
                   backgroundColor: 'var(--bg-main, #f8fafc)',
-                  borderLeft: '4px solid #4f46e5',
+                  borderLeft: '4px solid #10b981',
                   padding: '0.75rem 1rem',
                   borderRadius: '0 8px 8px 0',
                   fontSize: '0.85rem',

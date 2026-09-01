@@ -11,7 +11,7 @@ export const GaugeChart: React.FC<GaugeChartProps> = ({
   value,
   title,
   label,
-  color = '#4f46e5'
+  color = '#10b981'
 }) => {
   const percentage = Math.min(Math.max(value, 0), 100);
   

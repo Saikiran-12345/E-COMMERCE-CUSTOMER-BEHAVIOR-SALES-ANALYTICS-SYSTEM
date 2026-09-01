@@ -92,9 +92,9 @@ export const DataManagement: React.FC = () => {
   const tabStyle = (tab: string) => ({
     padding: '0.6rem 1.25rem',
     border: '1px solid var(--border-color, #e2e8f0)',
-    borderBottom: activeTab === tab ? '2px solid #4f46e5' : '1px solid var(--border-color, #e2e8f0)',
+    borderBottom: activeTab === tab ? '2px solid #10b981' : '1px solid var(--border-color, #e2e8f0)',
     backgroundColor: activeTab === tab ? 'var(--card-bg, #ffffff)' : 'var(--bg-main, #f8fafc)',
-    color: activeTab === tab ? '#4f46e5' : 'var(--text-muted, #64748b)',
+    color: activeTab === tab ? '#10b981' : 'var(--text-muted, #64748b)',
     fontWeight: activeTab === tab ? '700' : '500',
     fontSize: '0.85rem',
     cursor: 'pointer',
@@ -105,7 +105,7 @@ export const DataManagement: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Database size={26} color="#4f46e5" />
+        <Database size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Data Management
         </h1>
@@ -167,7 +167,7 @@ export const DataManagement: React.FC = () => {
             <button
               onClick={handleExport}
               style={{
-                marginTop: '1.25rem', backgroundColor: '#4f46e5', color: '#ffffff',
+                marginTop: '1.25rem', backgroundColor: '#10b981', color: '#ffffff',
                 border: 'none', borderRadius: '8px', padding: '0.65rem 1.5rem',
                 fontSize: '0.9rem', fontWeight: '600', cursor: 'pointer',
                 display: 'flex', alignItems: 'center', gap: '0.5rem'

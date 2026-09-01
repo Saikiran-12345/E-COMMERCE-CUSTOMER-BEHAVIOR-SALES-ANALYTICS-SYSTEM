@@ -132,7 +132,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem' }}>
           <div style={{
-            backgroundColor: '#4f46e5', padding: '0.4rem', borderRadius: '7px',
+            backgroundColor: '#10b981', padding: '0.4rem', borderRadius: '7px',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             color: '#ffffff', flexShrink: 0
           }}>
@@ -197,7 +197,7 @@ export const Sidebar: React.FC<SidebarProps> = ({
                         borderRadius: '7px',
                         justifyContent: isCollapsed ? 'center' : 'flex-start',
                         color: active ? '#ffffff' : '#94a3b8',
-                        backgroundColor: active ? '#4f46e5' : 'transparent',
+                        backgroundColor: active ? '#10b981' : 'transparent',
                         textDecoration: 'none',
                         fontSize: '0.875rem',
                         fontWeight: active ? '600' : '400',

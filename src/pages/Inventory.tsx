@@ -139,7 +139,7 @@ export const Inventory: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Package size={26} color="#4f46e5" />
+        <Package size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Inventory Management & ABC Valuation
         </h1>
@@ -152,7 +152,7 @@ export const Inventory: React.FC = () => {
           gap: '1rem', marginBottom: '1.5rem'
         }}>
           {[
-            { title: 'Total Stock Valuation (Cost)', value: `$${valuation.totalCostValue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, icon: <DollarSign size={20} color="#4f46e5" /> },
+            { title: 'Total Stock Valuation (Cost)', value: `$${valuation.totalCostValue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, icon: <DollarSign size={20} color="#10b981" /> },
             { title: 'Potential Retail Value', value: `$${valuation.totalRetailValue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, icon: <TrendingUp size={20} color="#10b981" /> },
             { title: 'Potential Profit margin', value: `$${valuation.potentialProfit.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, icon: <BarChart size={20} color="#f59e0b" /> },
             { title: 'Total Qty in Warehouse', value: valuation.totalItems.toLocaleString(), icon: <Package size={20} color="#6b7280" /> }
@@ -182,7 +182,7 @@ export const Inventory: React.FC = () => {
           borderRadius: '12px', padding: '1.25rem'
         }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <ListFilter size={18} color="#4f46e5" /> Stock Distribution List
+            <ListFilter size={18} color="#10b981" /> Stock Distribution List
           </h2>
           <DataTable
             data={abcData}
@@ -200,7 +200,7 @@ export const Inventory: React.FC = () => {
             borderRadius: '12px', padding: '1.25rem'
           }}>
             <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <Plus size={18} color="#4f46e5" /> Stock Adjustment
+              <Plus size={18} color="#10b981" /> Stock Adjustment
             </h2>
             <form onSubmit={handleAdjustStock} style={{ display: 'flex', flexDirection: 'column', gap: '0.85rem' }}>
               <div>
@@ -275,7 +275,7 @@ export const Inventory: React.FC = () => {
               <button
                 type="submit"
                 style={{
-                  backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                  backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                   padding: '0.55rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                   marginTop: '0.5rem'
                 }}
@@ -312,7 +312,7 @@ export const Inventory: React.FC = () => {
         borderRadius: '12px', padding: '1.25rem', marginBottom: '1.5rem'
       }}>
         <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1.25rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-          <BarChart size={18} color="#4f46e5" /> Inventory Value Distribution by Category
+          <BarChart size={18} color="#10b981" /> Inventory Value Distribution by Category
         </h2>
         <div style={{ width: '100%', height: '300px' }}>
           <ResponsiveContainer width="100%" height="100%">
@@ -321,7 +321,7 @@ export const Inventory: React.FC = () => {
               <YAxis stroke="var(--text-muted, #94a3b8)" />
               <Tooltip formatter={(value) => `$${Number(value).toFixed(2)}`} />
               <Legend />
-              <Bar dataKey="costVal" name="Total Cost Value" fill="#4f46e5" radius={[4, 4, 0, 0]} />
+              <Bar dataKey="costVal" name="Total Cost Value" fill="#10b981" radius={[4, 4, 0, 0]} />
               <Bar dataKey="retailVal" name="Total Retail Value" fill="#10b981" radius={[4, 4, 0, 0]} />
             </RechartBarChart>
           </ResponsiveContainer>

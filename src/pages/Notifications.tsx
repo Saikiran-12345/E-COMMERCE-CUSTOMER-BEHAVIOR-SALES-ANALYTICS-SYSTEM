@@ -96,7 +96,7 @@ export const Notifications: React.FC = () => {
       case 'REVENUE_MILESTONE':
         return <Milestone size={18} color="#9333ea" />;
       default:
-        return <Info size={18} color="#3b82f6" />;
+        return <Info size={18} color="#10b981" />;
     }
   };
 
@@ -104,7 +104,7 @@ export const Notifications: React.FC = () => {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Bell size={26} color="#4f46e5" />
+          <Bell size={26} color="#10b981" />
           <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
             System Alerts & Notifications
           </h1>
@@ -199,7 +199,7 @@ export const Notifications: React.FC = () => {
                 style={{
                   backgroundColor: notif.isRead ? 'var(--card-bg, #ffffff)' : 'var(--bg-main, #f8fafc)',
                   border: '1px solid var(--border-color, #e2e8f0)',
-                  borderLeft: notif.isRead ? '4px solid #cbd5e1' : '4px solid #4f46e5',
+                  borderLeft: notif.isRead ? '4px solid #cbd5e1' : '4px solid #10b981',
                   borderRadius: '8px',
                   padding: '1rem',
                   display: 'flex',
@@ -233,12 +233,12 @@ export const Notifications: React.FC = () => {
                     style={{
                       background: 'none',
                       border: 'none',
-                      color: '#4f46e5',
+                      color: '#10b981',
                       cursor: 'pointer',
                       padding: '0.2rem',
                       borderRadius: '4px'
                     }}
-                    onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#e0e7ff')}
+                    onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#d1fae5')}
                     onMouseOut={(e) => (e.currentTarget.style.backgroundColor = 'transparent')}
                   >
                     <Check size={16} />

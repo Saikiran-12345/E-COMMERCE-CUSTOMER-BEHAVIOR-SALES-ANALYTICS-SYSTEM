@@ -83,7 +83,7 @@ export const SettingsPage: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <SettingsIcon size={26} color="#4f46e5" />
+        <SettingsIcon size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           System Settings
         </h1>
@@ -92,7 +92,7 @@ export const SettingsPage: React.FC = () => {
       {/* Appearance */}
       <div style={cardStyle}>
         <h3 style={{ margin: '0 0 1rem', fontSize: '1rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)', display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Palette size={18} color="#4f46e5" /> Appearance
+          <Palette size={18} color="#10b981" /> Appearance
         </h3>
 
         <div style={{ marginBottom: '1.25rem' }}>
@@ -106,11 +106,11 @@ export const SettingsPage: React.FC = () => {
                 key={mode}
                 onClick={() => handleChange('theme', mode)}
                 style={{
-                  border: `2px solid ${settings.theme === mode ? '#4f46e5' : 'var(--border-color, #e2e8f0)'}`,
+                  border: `2px solid ${settings.theme === mode ? '#10b981' : 'var(--border-color, #e2e8f0)'}`,
                   borderRadius: '10px', padding: '0.75rem 1.5rem', cursor: 'pointer',
                   display: 'flex', alignItems: 'center', gap: '0.5rem',
-                  backgroundColor: settings.theme === mode ? '#e0e7ff' : 'var(--bg-main, #f8fafc)',
-                  color: settings.theme === mode ? '#4f46e5' : 'var(--text-main, #334155)',
+                  backgroundColor: settings.theme === mode ? '#d1fae5' : 'var(--bg-main, #f8fafc)',
+                  color: settings.theme === mode ? '#10b981' : 'var(--text-main, #334155)',
                   fontWeight: settings.theme === mode ? '700' : '500', fontSize: '0.9rem',
                   transition: 'all 0.2s'
                 }}
@@ -176,7 +176,7 @@ export const SettingsPage: React.FC = () => {
                 onClick={() => handleChange(key, !settings[key])}
                 style={{
                   width: '46px', height: '26px', borderRadius: '999px', cursor: 'pointer',
-                  backgroundColor: settings[key] ? '#4f46e5' : '#cbd5e1',
+                  backgroundColor: settings[key] ? '#10b981' : '#cbd5e1',
                   position: 'relative', transition: 'background-color 0.2s', flexShrink: 0
                 }}
               >
@@ -196,7 +196,7 @@ export const SettingsPage: React.FC = () => {
         <button
           onClick={handleSave}
           style={{
-            backgroundColor: '#4f46e5', color: '#ffffff', border: 'none',
+            backgroundColor: '#10b981', color: '#ffffff', border: 'none',
             borderRadius: '8px', padding: '0.65rem 1.5rem', fontSize: '0.9rem',
             fontWeight: '600', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.5rem'
           }}

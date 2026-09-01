@@ -182,7 +182,7 @@ export const SalesAnalytics: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <BarChart3 size={26} color="#4f46e5" />
+        <BarChart3 size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Sales Revenue Analytics
         </h1>
@@ -210,7 +210,7 @@ export const SalesAnalytics: React.FC = () => {
 
         {/* Weekly */}
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', display: 'flex', alignItems: 'center', gap: '0.75rem' }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.6rem', borderRadius: '8px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.6rem', borderRadius: '8px' }}>
             <Calendar size={20} />
           </div>
           <div>
@@ -298,7 +298,7 @@ export const SalesAnalytics: React.FC = () => {
                 <XAxis dataKey="week" stroke="var(--text-muted, #64748b)" fontSize={10} />
                 <YAxis stroke="var(--text-muted, #64748b)" fontSize={12} />
                 <Tooltip formatter={(value) => [`$${value}`, 'Revenue']} />
-                <Bar dataKey="revenue" fill="#4f46e5" radius={[4, 4, 0, 0]} name="Weekly Revenue ($)" />
+                <Bar dataKey="revenue" fill="#10b981" radius={[4, 4, 0, 0]} name="Weekly Revenue ($)" />
               </BarChart>
             </ResponsiveContainer>
           </div>
@@ -328,7 +328,7 @@ export const SalesAnalytics: React.FC = () => {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '0.5rem' }}>
           <div>
             <h3 style={{ fontSize: '1.05rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <span style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: '700' }}>AI MODEL</span>
+              <span style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.2rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: '700' }}>AI MODEL</span>
               Predictive Sales Forecast (Next 6 Months)
             </h3>
             <p style={{ fontSize: '0.75rem', color: 'var(--text-muted, #64748b)', margin: '0.25rem 0 0' }}>

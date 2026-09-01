@@ -11,7 +11,7 @@ export const CohortAnalysis: React.FC = () => {
   }, []);
 
   const getHeatmapColor = (pct: number) => {
-    if (pct === 100) return '#4f46e5'; // Deep Indigo for birth month
+    if (pct === 100) return '#10b981'; // Deep Indigo for birth month
     if (pct > 50) return 'rgba(16, 185, 129, 0.9)'; // strong retention green
     if (pct > 30) return 'rgba(16, 185, 129, 0.6)'; // moderate retention green
     if (pct > 15) return 'rgba(245, 158, 11, 0.5)'; // low-mid retention orange
@@ -29,7 +29,7 @@ export const CohortAnalysis: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Calendar size={26} color="#4f46e5" />
+        <Calendar size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Customer Retention Cohort Analysis
         </h1>
@@ -37,7 +37,7 @@ export const CohortAnalysis: React.FC = () => {
 
       {/* COHORT INFO PANEL */}
       <div style={{
-        backgroundColor: '#f0f9ff', border: '1px solid #bae6fd', borderRadius: '12px',
+        backgroundColor: '#ecfdf5', border: '1px solid #bae6fd', borderRadius: '12px',
         padding: '1rem 1.25rem', color: '#0369a1', fontSize: '0.875rem', lineHeight: '1.5',
         display: 'flex', gap: '0.75rem', alignItems: 'flex-start', marginBottom: '1.5rem'
       }}>

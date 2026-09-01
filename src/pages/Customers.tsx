@@ -113,7 +113,7 @@ export const Customers: React.FC = () => {
         marginBottom: '2rem'
       }}>
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.75rem', borderRadius: '10px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.75rem', borderRadius: '10px' }}>
             <User size={22} />
           </div>
           <div>
@@ -316,7 +316,7 @@ export const Customers: React.FC = () => {
           <div>
             {/* Header profile block */}
             <div style={{ display: 'flex', gap: '1.5rem', alignItems: 'center', borderBottom: '1px solid var(--border-color, #e2e8f0)', paddingBottom: '1.25rem', marginBottom: '1.25rem' }}>
-              <div style={{ width: '56px', height: '56px', backgroundColor: '#e0e7ff', color: '#4f46e5', borderRadius: '50%', display: 'flex', alignItems: 'center', fontSize: '1.5rem', fontWeight: 'bold', justifyContent: 'center' }}>
+              <div style={{ width: '56px', height: '56px', backgroundColor: '#d1fae5', color: '#10b981', borderRadius: '50%', display: 'flex', alignItems: 'center', fontSize: '1.5rem', fontWeight: 'bold', justifyContent: 'center' }}>
                 {focusedCustomer.name.split(' ').map((n) => n[0]).join('')}
               </div>
               <div style={{ flex: 1 }}>

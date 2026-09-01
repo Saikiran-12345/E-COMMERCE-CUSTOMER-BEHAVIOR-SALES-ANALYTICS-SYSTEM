@@ -42,7 +42,7 @@ export const NotFound: React.FC = () => {
       <Link
         to="/dashboard"
         style={{
-          backgroundColor: '#4f46e5',
+          backgroundColor: '#10b981',
           color: '#ffffff',
           padding: '0.75rem 1.5rem',
           borderRadius: '8px',
@@ -52,8 +52,8 @@ export const NotFound: React.FC = () => {
           boxShadow: '0 4px 6px -1px rgba(79, 70, 229, 0.2)',
           transition: 'background-color 0.2s'
         }}
-        onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#4338ca')}
-        onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#4f46e5')}
+        onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#047857')}
+        onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#10b981')}
       >
         Return to Dashboard
       </Link>

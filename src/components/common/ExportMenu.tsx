@@ -96,7 +96,7 @@ export const ExportMenu: React.FC<ExportMenuProps> = ({
               onMouseOver={(e) => e.currentTarget.style.backgroundColor = 'var(--bg-main, #f8fafc)'}
               onMouseOut={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
             >
-              <FileCode size={14} color="#4f46e5" /> JSON Structure
+              <FileCode size={14} color="#10b981" /> JSON Structure
             </button>
           )}
 

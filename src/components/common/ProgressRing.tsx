@@ -12,7 +12,7 @@ export const ProgressRing: React.FC<ProgressRingProps> = ({
   percentage,
   size = 50,
   strokeWidth = 5,
-  color = '#4f46e5',
+  color = '#10b981',
   bgColor = 'var(--bg-main, #f1f5f9)'
 }) => {
   const radius = (size - strokeWidth) / 2;

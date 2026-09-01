@@ -66,7 +66,7 @@ export const Campaigns: React.FC = () => {
         let color = '#64748b'; // gray
         if (row.status === 'ACTIVE') color = '#10b981'; // green
         if (row.status === 'PAUSED') color = '#f59e0b'; // orange
-        if (row.status === 'COMPLETED') color = '#3b82f6'; // blue
+        if (row.status === 'COMPLETED') color = '#10b981'; // blue
         return (
           <span style={{
             backgroundColor: color + '20', color, padding: '0.15rem 0.5rem',
@@ -129,7 +129,7 @@ export const Campaigns: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Megaphone size={26} color="#4f46e5" />
+        <Megaphone size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Marketing Campaign Performance
         </h1>
@@ -141,7 +141,7 @@ export const Campaigns: React.FC = () => {
         gap: '1rem', marginBottom: '1.5rem'
       }}>
         {[
-          { title: 'Total Assigned Budget', value: `$${totalBudget.toLocaleString()}`, icon: <DollarSign size={20} color="#4f46e5" /> },
+          { title: 'Total Assigned Budget', value: `$${totalBudget.toLocaleString()}`, icon: <DollarSign size={20} color="#10b981" /> },
           { title: 'Total Actual Spend', value: `$${totalSpend.toLocaleString()}`, icon: <Eye size={20} color="#6b7280" /> },
           { title: 'Total Attributed Revenue', value: `$${totalRevenue.toLocaleString()}`, icon: <Award size={20} color="#10b981" /> },
           { title: 'Average Campaigns ROI', value: `${avgROI >= 0 ? '+' : ''}${avgROI.toFixed(1)}%`, icon: <Megaphone size={20} color="#f59e0b" /> }
@@ -329,7 +329,7 @@ export const Campaigns: React.FC = () => {
             <button
               type="submit"
               style={{
-                backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                 padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                 marginTop: '0.5rem'
               }}

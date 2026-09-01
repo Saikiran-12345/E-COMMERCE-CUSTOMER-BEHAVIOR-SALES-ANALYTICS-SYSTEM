@@ -48,7 +48,7 @@ export const DateRangePicker: React.FC<DateRangePickerProps> = ({
     padding: '0.4rem 0.8rem',
     borderRadius: '6px',
     border: '1px solid var(--border-color, #cbd5e1)',
-    backgroundColor: isActive ? '#4f46e5' : 'var(--card-bg, #ffffff)',
+    backgroundColor: isActive ? '#10b981' : 'var(--card-bg, #ffffff)',
     color: isActive ? '#ffffff' : 'var(--text-main, #334155)',
     fontSize: '0.8rem',
     fontWeight: 500,

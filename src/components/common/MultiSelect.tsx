@@ -86,8 +86,8 @@ export const MultiSelect: React.FC<MultiSelectProps> = ({
                     display: 'inline-flex',
                     alignItems: 'center',
                     gap: '0.2rem',
-                    backgroundColor: '#e0e7ff',
-                    color: '#4f46e5',
+                    backgroundColor: '#d1fae5',
+                    color: '#10b981',
                     padding: '0.1rem 0.45rem',
                     borderRadius: '4px',
                     fontSize: '0.75rem',
@@ -102,7 +102,7 @@ export const MultiSelect: React.FC<MultiSelectProps> = ({
                       border: 'none',
                       padding: 0,
                       cursor: 'pointer',
-                      color: '#4f46e5',
+                      color: '#10b981',
                       display: 'flex',
                       alignItems: 'center'
                     }}
@@ -179,7 +179,7 @@ export const MultiSelect: React.FC<MultiSelectProps> = ({
                       fontSize: '0.85rem',
                       cursor: 'pointer',
                       backgroundColor: isSelected ? 'var(--bg-main, #f8fafc)' : 'transparent',
-                      color: isSelected ? '#4f46e5' : 'var(--text-main, #334155)',
+                      color: isSelected ? '#10b981' : 'var(--text-main, #334155)',
                       fontWeight: isSelected ? 600 : 400
                     }}
                     onMouseOver={(e) => e.currentTarget.style.backgroundColor = 'var(--bg-main, #f8fafc)'}

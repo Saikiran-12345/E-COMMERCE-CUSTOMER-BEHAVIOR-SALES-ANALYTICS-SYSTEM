@@ -25,7 +25,7 @@ import { storageService } from '../services/storageService';
 import type { ActivityLog } from '../types';
 import { Badge } from '../components/common/Badge';
 
-const COLORS = ['#4f46e5', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899'];
+const COLORS = ['#10b981', '#10b981', '#f59e0b', '#ef4444', '#8b5cf6', '#ec4899'];
 
 export const Dashboard: React.FC = () => {
   const [kpis, setKpis] = useState(analyticsService.getKPIs());
@@ -100,7 +100,7 @@ export const Dashboard: React.FC = () => {
 
         {/* Total Orders */}
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.75rem', borderRadius: '10px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.75rem', borderRadius: '10px' }}>
             <ClipboardList size={22} />
           </div>
           <div>
@@ -181,15 +181,15 @@ export const Dashboard: React.FC = () => {
               <AreaChart data={salesTrends}>
                 <defs>
                   <linearGradient id="colorRevenue" x1="0" y1="0" x2="0" y2="1">
-                    <stop offset="5%" stopColor="#4f46e5" stopOpacity={0.3} />
-                    <stop offset="95%" stopColor="#4f46e5" stopOpacity={0} />
+                    <stop offset="5%" stopColor="#10b981" stopOpacity={0.3} />
+                    <stop offset="95%" stopColor="#10b981" stopOpacity={0} />
                   </linearGradient>
                 </defs>
                 <CartesianGrid strokeDasharray="3 3" vertical={false} stroke="var(--border-color, #e2e8f0)" />
                 <XAxis dataKey="month" stroke="var(--text-muted, #64748b)" fontSize={12} />
                 <YAxis stroke="var(--text-muted, #64748b)" fontSize={12} />
                 <Tooltip formatter={(value) => [`$${value}`, 'Revenue']} />
-                <Area type="monotone" dataKey="revenue" stroke="#4f46e5" strokeWidth={2} fillOpacity={1} fill="url(#colorRevenue)" />
+                <Area type="monotone" dataKey="revenue" stroke="#10b981" strokeWidth={2} fillOpacity={1} fill="url(#colorRevenue)" />
               </AreaChart>
             </ResponsiveContainer>
           </div>

@@ -173,7 +173,7 @@ export const Categories: React.FC = () => {
             setIsAddOpen(true);
           }}
           style={{
-            backgroundColor: '#4f46e5',
+            backgroundColor: '#10b981',
             color: '#ffffff',
             border: 'none',
             padding: '0.6rem 1.2rem',
@@ -187,8 +187,8 @@ export const Categories: React.FC = () => {
             boxShadow: '0 4px 6px -1px rgba(79, 70, 229, 0.2)',
             transition: 'background-color 0.2s'
           }}
-          onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#4338ca')}
-          onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#4f46e5')}
+          onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#047857')}
+          onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#10b981')}
         >
           <Plus size={18} />
           Create Category
@@ -225,7 +225,7 @@ export const Categories: React.FC = () => {
         marginBottom: '2rem'
       }}>
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.75rem', borderRadius: '10px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.75rem', borderRadius: '10px' }}>
             <Folder size={22} />
           </div>
           <div>
@@ -353,7 +353,7 @@ export const Categories: React.FC = () => {
                           borderRadius: '6px',
                           border: '1px solid var(--border-color, #cbd5e1)',
                           background: 'none',
-                          color: '#4f46e5',
+                          color: '#10b981',
                           cursor: 'pointer'
                         }}
                         onMouseOver={(e) => (e.currentTarget.style.backgroundColor = 'var(--btn-ghost-hover, #f1f5f9)')}
@@ -411,7 +411,7 @@ export const Categories: React.FC = () => {
           </div>
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
             <button type="button" onClick={() => setIsAddOpen(false)} style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', background: 'none', cursor: 'pointer' }}>Cancel</button>
-            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#4f46e5', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Category</button>
+            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#10b981', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Category</button>
           </div>
         </form>
       </Modal>
@@ -441,7 +441,7 @@ export const Categories: React.FC = () => {
           </div>
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
             <button type="button" onClick={() => setIsEditOpen(false)} style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', background: 'none', cursor: 'pointer' }}>Cancel</button>
-            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#4f46e5', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Changes</button>
+            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#10b981', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Changes</button>
           </div>
         </form>
       </Modal>

@@ -53,14 +53,14 @@ export const GeoAnalytics: React.FC = () => {
   ];
 
   // Colors mapping for charts
-  const COLORS = ['#4f46e5', '#10b981', '#f59e0b', '#ef4444', '#a855f7', '#0369a1', '#64748b'];
+  const COLORS = ['#10b981', '#10b981', '#f59e0b', '#ef4444', '#a855f7', '#0369a1', '#64748b'];
 
   const sortedChartData = [...regions].sort((a, b) => b.totalRevenue - a.totalRevenue).slice(0, 6);
 
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Globe size={26} color="#4f46e5" />
+        <Globe size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Geographic Regional Sales Analytics
         </h1>
@@ -73,7 +73,7 @@ export const GeoAnalytics: React.FC = () => {
           gap: '1rem', marginBottom: '1.5rem'
         }}>
           {[
-            { title: 'Global Cities Served', value: regions.length, icon: <MapPin size={20} color="#4f46e5" /> },
+            { title: 'Global Cities Served', value: regions.length, icon: <MapPin size={20} color="#10b981" /> },
             { title: 'Aggregate Revenue', value: `$${summary.totalRevenue.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`, icon: <DollarSign size={20} color="#10b981" /> },
             { title: 'Registered Geo-Customers', value: summary.totalCustomers.toLocaleString(), icon: <Users size={20} color="#f59e0b" /> },
             { title: 'Completed Regional Orders', value: summary.totalOrders.toLocaleString(), icon: <ClipboardCheck size={20} color="#6b7280" /> }

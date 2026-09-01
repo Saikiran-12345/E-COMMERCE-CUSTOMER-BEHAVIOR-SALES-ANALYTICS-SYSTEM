@@ -105,7 +105,7 @@ export class ErrorBoundary extends Component<Props, State> {
             <button
               onClick={this.handleReset}
               style={{
-                backgroundColor: '#4f46e5',
+                backgroundColor: '#10b981',
                 color: '#ffffff',
                 border: 'none',
                 padding: '0.75rem 1.5rem',
@@ -116,8 +116,8 @@ export class ErrorBoundary extends Component<Props, State> {
                 transition: 'background-color 0.2s',
                 display: 'inline-block'
               }}
-              onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#4338ca')}
-              onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#4f46e5')}
+              onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#047857')}
+              onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#10b981')}
             >
               Return to Dashboard
             </button>

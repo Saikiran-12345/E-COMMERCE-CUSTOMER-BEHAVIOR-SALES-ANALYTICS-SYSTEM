@@ -41,7 +41,7 @@ export const CRM: React.FC = () => {
     // Build journey events
     const rawEvents = crmService.getJourneyEvents(selectedCustomerId);
     const mappedEvents = rawEvents.map(evt => {
-      let color = '#3b82f6'; // blue
+      let color = '#10b981'; // blue
       if (evt.eventType === 'COMPLAINT') color = '#ef4444'; // red
       if (evt.eventType === 'REPEAT_PURCHASE') color = '#10b981'; // green
       if (evt.eventType === 'CAMPAIGN_CLICK') color = '#f59e0b'; // orange
@@ -120,7 +120,7 @@ export const CRM: React.FC = () => {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Users size={26} color="#4f46e5" />
+          <Users size={26} color="#10b981" />
           <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
             Customer Relationship Management
           </h1>
@@ -155,7 +155,7 @@ export const CRM: React.FC = () => {
             {/* Quick Profile Summary Card */}
             <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <UserCheck size={18} color="#4f46e5" /> Profile Overview
+                <UserCheck size={18} color="#10b981" /> Profile Overview
               </h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem', fontSize: '0.875rem' }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ color: 'var(--text-muted, #64748b)' }}>Name:</span><span style={{ fontWeight: 600 }}>{activeCustomer.name}</span></div>
@@ -164,7 +164,7 @@ export const CRM: React.FC = () => {
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ color: 'var(--text-muted, #64748b)' }}>Total Orders:</span><span>{activeCustomer.totalOrders}</span></div>
                 <div style={{ display: 'flex', justifyContent: 'space-between' }}><span style={{ color: 'var(--text-muted, #64748b)' }}>Segment Tier:</span>
                   <span style={{
-                    backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.15rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: 700
+                    backgroundColor: '#d1fae5', color: '#10b981', padding: '0.15rem 0.5rem', borderRadius: '4px', fontSize: '0.75rem', fontWeight: 700
                   }}>{activeCustomer.segment}</span>
                 </div>
               </div>
@@ -174,7 +174,7 @@ export const CRM: React.FC = () => {
             {healthScore && (
               <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', textAlign: 'center' }}>
                 <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.4rem', justifyContent: 'center' }}>
-                  <ShieldAlert size={18} color="#4f46e5" /> Health Index
+                  <ShieldAlert size={18} color="#10b981" /> Health Index
                 </h2>
                 <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', gap: '0.5rem' }}>
                   <div style={{
@@ -196,7 +196,7 @@ export const CRM: React.FC = () => {
             {/* Customer Journey Timeline */}
             <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <Calendar size={18} color="#4f46e5" /> Customer Journey
+                <Calendar size={18} color="#10b981" /> Customer Journey
               </h2>
               <div style={{ maxHeight: '250px', overflowY: 'auto' }}>
                 <Timeline events={journeyEvents} />
@@ -209,7 +209,7 @@ export const CRM: React.FC = () => {
             {/* Notes Section */}
             <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <FileText size={18} color="#4f46e5" /> Client Notes Log
+                <FileText size={18} color="#10b981" /> Client Notes Log
               </h2>
               
               {/* Add Note Form */}
@@ -243,7 +243,7 @@ export const CRM: React.FC = () => {
                   <button
                     type="submit"
                     style={{
-                      backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '6px',
+                      backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '6px',
                       padding: '0.4rem 0.8rem', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '0.2rem'
                     }}
                   >
@@ -270,7 +270,7 @@ export const CRM: React.FC = () => {
                           color: note.type === 'COMPLAINT' ? '#b91c1c' : note.type === 'COMPLIMENT' ? '#15803d' : '#0369a1'
                         }}>{note.type}</span>
                         <div style={{ display: 'flex', gap: '0.35rem', alignItems: 'center' }}>
-                          <button onClick={() => handlePinNote(note.noteId)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: note.isPinned ? '#4f46e5' : '#94a3b8' }}>
+                          <button onClick={() => handlePinNote(note.noteId)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: note.isPinned ? '#10b981' : '#94a3b8' }}>
                             <Pin size={14} />
                           </button>
                           <button onClick={() => handleDeleteNote(note.noteId)} style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#ef4444' }}>
@@ -289,7 +289,7 @@ export const CRM: React.FC = () => {
             {/* Tasks Section */}
             <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem' }}>
               <h2 style={{ fontSize: '1.1rem', fontWeight: 700, marginBottom: '1rem', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-                <CheckSquare size={18} color="#4f46e5" /> Follow-Up Tasks
+                <CheckSquare size={18} color="#10b981" /> Follow-Up Tasks
               </h2>
 
               {/* Add Task Form */}
@@ -342,7 +342,7 @@ export const CRM: React.FC = () => {
                 <button
                   type="submit"
                   style={{
-                    backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '6px',
+                    backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '6px',
                     padding: '0.45rem', cursor: 'pointer', fontSize: '0.85rem', fontWeight: 600
                   }}
                 >

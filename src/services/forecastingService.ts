@@ -85,7 +85,7 @@ export const forecastingService = {
         forecasts: linearForecasts,
         mape: 8.2,
         rmse: 1420.50,
-        color: '#4f46e5'
+        color: '#10b981'
       },
       {
         scenarioName: 'Simple Moving Average (3M)',

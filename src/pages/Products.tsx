@@ -230,7 +230,7 @@ export const Products: React.FC = () => {
             setIsAddModalOpen(true);
           }}
           style={{
-            backgroundColor: '#4f46e5',
+            backgroundColor: '#10b981',
             color: '#ffffff',
             border: 'none',
             padding: '0.6rem 1.2rem',
@@ -244,8 +244,8 @@ export const Products: React.FC = () => {
             boxShadow: '0 4px 6px -1px rgba(79, 70, 229, 0.2)',
             transition: 'background-color 0.2s'
           }}
-          onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#4338ca')}
-          onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#4f46e5')}
+          onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#047857')}
+          onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#10b981')}
         >
           <Plus size={18} />
           Add Product
@@ -269,7 +269,7 @@ export const Products: React.FC = () => {
           alignItems: 'center',
           gap: '1rem'
         }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.75rem', borderRadius: '10px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.75rem', borderRadius: '10px' }}>
             <ShoppingBag size={22} />
           </div>
           <div>
@@ -542,7 +542,7 @@ export const Products: React.FC = () => {
                             borderRadius: '6px',
                             border: '1px solid var(--border-color, #cbd5e1)',
                             background: 'none',
-                            color: '#4f46e5',
+                            color: '#10b981',
                             cursor: 'pointer'
                           }}
                           onMouseOver={(e) => (e.currentTarget.style.backgroundColor = 'var(--btn-ghost-hover, #f1f5f9)')}
@@ -632,7 +632,7 @@ export const Products: React.FC = () => {
           </div>
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
             <button type="button" onClick={() => setIsAddModalOpen(false)} style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', background: 'none', cursor: 'pointer' }}>Cancel</button>
-            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#4f46e5', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Product</button>
+            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#10b981', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Product</button>
           </div>
         </form>
       </Modal>
@@ -686,7 +686,7 @@ export const Products: React.FC = () => {
           </div>
           <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '0.75rem' }}>
             <button type="button" onClick={() => setIsEditModalOpen(false)} style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', background: 'none', cursor: 'pointer' }}>Cancel</button>
-            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#4f46e5', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Changes</button>
+            <button type="submit" style={{ padding: '0.55rem 1.2rem', borderRadius: '6px', border: 'none', backgroundColor: '#10b981', color: '#ffffff', cursor: 'pointer', fontWeight: '600' }}>Save Changes</button>
           </div>
         </form>
       </Modal>

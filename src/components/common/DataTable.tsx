@@ -215,7 +215,7 @@ export function DataTable<T extends Record<string, any>>({
                           <button
                             onClick={() => actions.onView!(row)}
                             aria-label="View"
-                            style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#3b82f6', padding: 4 }}
+                            style={{ background: 'none', border: 'none', cursor: 'pointer', color: '#10b981', padding: 4 }}
                           >
                             <Eye size={16} />
                           </button>

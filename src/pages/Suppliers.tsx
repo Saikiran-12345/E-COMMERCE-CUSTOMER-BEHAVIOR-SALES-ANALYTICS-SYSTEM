@@ -171,7 +171,7 @@ export const Suppliers: React.FC = () => {
                 loadData();
               }}
               style={{
-                backgroundColor: '#3b82f6', color: '#fff', border: 'none',
+                backgroundColor: '#10b981', color: '#fff', border: 'none',
                 borderRadius: '4px', padding: '0.2rem 0.5rem', fontSize: '0.75rem', cursor: 'pointer'
               }}
             >
@@ -197,7 +197,7 @@ export const Suppliers: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Truck size={26} color="#4f46e5" />
+        <Truck size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Supplier Relations & Purchase Orders (PO)
         </h1>
@@ -210,7 +210,7 @@ export const Suppliers: React.FC = () => {
           borderRadius: '12px', padding: '1.25rem'
         }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <ClipboardList size={18} color="#4f46e5" /> Partner Supplier Registry
+            <ClipboardList size={18} color="#10b981" /> Partner Supplier Registry
           </h2>
           <DataTable
             data={suppliers}
@@ -322,7 +322,7 @@ export const Suppliers: React.FC = () => {
             <button
               type="submit"
               style={{
-                backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                 padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                 marginTop: '0.5rem'
               }}
@@ -340,7 +340,7 @@ export const Suppliers: React.FC = () => {
           borderRadius: '12px', padding: '1.25rem'
         }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <FileText size={18} color="#4f46e5" /> Purchase Order Ledger
+            <FileText size={18} color="#10b981" /> Purchase Order Ledger
           </h2>
           <DataTable
             data={purchaseOrders}
@@ -396,7 +396,7 @@ export const Suppliers: React.FC = () => {
             <button
               type="submit"
               style={{
-                backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                 padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                 marginTop: '0.5rem'
               }}

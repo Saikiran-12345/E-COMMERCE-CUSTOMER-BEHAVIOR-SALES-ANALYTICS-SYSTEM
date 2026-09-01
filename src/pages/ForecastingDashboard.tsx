@@ -121,7 +121,7 @@ export const ForecastingDashboard: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <TrendingUp size={26} color="#4f46e5" />
+        <TrendingUp size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Advanced Predictive Sales Forecasting
         </h1>
@@ -138,7 +138,7 @@ export const ForecastingDashboard: React.FC = () => {
         }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '1rem' }}>
             <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: 0, display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <Cpu size={18} color="#4f46e5" /> Forecast Extrapolations (Confidence Bounds)
+              <Cpu size={18} color="#10b981" /> Forecast Extrapolations (Confidence Bounds)
             </h2>
             
             <div style={{ display: 'flex', gap: '0.35rem' }}>
@@ -170,11 +170,11 @@ export const ForecastingDashboard: React.FC = () => {
                   <Tooltip formatter={(value) => `$${Number(value).toFixed(2)}`} />
                   <Legend />
                   {/* Confidence Interval shaded area */}
-                  <Area dataKey="Lower" stroke="none" fill="#4f46e5" fillOpacity={0.08} name="Confidence Lower Bound" />
-                  <Area dataKey="Upper" stroke="none" fill="#4f46e5" fillOpacity={0.08} name="Confidence Upper Bound" />
+                  <Area dataKey="Lower" stroke="none" fill="#10b981" fillOpacity={0.08} name="Confidence Lower Bound" />
+                  <Area dataKey="Upper" stroke="none" fill="#10b981" fillOpacity={0.08} name="Confidence Upper Bound" />
                   
                   <Line type="monotone" dataKey="Actual" stroke="#10b981" strokeWidth={2.5} dot={{ r: 4 }} name="Historical Actual" />
-                  <Line type="monotone" dataKey="Forecast" stroke="#4f46e5" strokeDasharray="5 5" strokeWidth={2.5} dot={{ r: 4 }} name="Extrapolated Forecast" />
+                  <Line type="monotone" dataKey="Forecast" stroke="#10b981" strokeDasharray="5 5" strokeWidth={2.5} dot={{ r: 4 }} name="Extrapolated Forecast" />
                 </ComposedChart>
               </ResponsiveContainer>
             )}
@@ -223,7 +223,7 @@ export const ForecastingDashboard: React.FC = () => {
       }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '1rem' }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: 0, display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <BarChart size={18} color="#4f46e5" /> Strategic "What-If" Business Simulator
+            <BarChart size={18} color="#10b981" /> Strategic "What-If" Business Simulator
           </h2>
           <button
             onClick={handleResetSliders}
@@ -243,7 +243,7 @@ export const ForecastingDashboard: React.FC = () => {
             <div style={sliderContainerStyle}>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
                 <span style={{ fontWeight: 600 }}>Traffic Volume Growth</span>
-                <span style={{ color: '#4f46e5', fontWeight: 700 }}>{((trafficScale - 1) * 100).toFixed(0)}%</span>
+                <span style={{ color: '#10b981', fontWeight: 700 }}>{((trafficScale - 1) * 100).toFixed(0)}%</span>
               </div>
               <input
                 type="range"
@@ -259,7 +259,7 @@ export const ForecastingDashboard: React.FC = () => {
             <div style={sliderContainerStyle}>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
                 <span style={{ fontWeight: 600 }}>Checkout Conversion Rate</span>
-                <span style={{ color: '#4f46e5', fontWeight: 700 }}>{((conversionScale - 1) * 100).toFixed(0)}%</span>
+                <span style={{ color: '#10b981', fontWeight: 700 }}>{((conversionScale - 1) * 100).toFixed(0)}%</span>
               </div>
               <input
                 type="range"
@@ -275,7 +275,7 @@ export const ForecastingDashboard: React.FC = () => {
             <div style={sliderContainerStyle}>
               <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.85rem' }}>
                 <span style={{ fontWeight: 600 }}>Average Order Value (AOV)</span>
-                <span style={{ color: '#4f46e5', fontWeight: 700 }}>{((aovScale - 1) * 100).toFixed(0)}%</span>
+                <span style={{ color: '#10b981', fontWeight: 700 }}>{((aovScale - 1) * 100).toFixed(0)}%</span>
               </div>
               <input
                 type="range"

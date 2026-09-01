@@ -21,9 +21,9 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header
       style={{
         height: '64px',
-        backgroundColor: 'var(--navbar-bg, #ffffff)',
-        color: 'var(--navbar-fg, #1e293b)',
-        borderBottom: '1px solid var(--border-color, #e2e8f0)',
+        backgroundColor: 'var(--sidebar-bg, #0f172a)',
+        color: '#f8fafc',
+        borderBottom: '1px solid rgba(255,255,255,0.07)',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'space-between',
@@ -31,7 +31,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         position: 'sticky',
         top: 0,
         zIndex: 30,
-        boxShadow: '0 1px 3px rgba(0, 0, 0, 0.05)'
+        boxShadow: '0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06)'
       }}
     >
       {/* Left section: Hamburger (mobile) and Brand / Search */}
@@ -41,7 +41,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           style={{
             background: 'none',
             border: 'none',
-            color: 'inherit',
+            color: '#10b981',
             cursor: 'pointer',
             padding: '0.25rem',
             display: 'flex',
@@ -53,7 +53,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <Menu size={22} />
         </button>
 
-        <h2 style={{ fontSize: '1.15rem', fontWeight: '600', margin: 0 }}>
+        <h2 style={{ fontSize: '1.25rem', fontWeight: '700', margin: 0, color: '#10b981', letterSpacing: '-0.5px' }}>
           E-Commerce Analytics
         </h2>
       </div>
@@ -67,14 +67,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           style={{
             background: 'none',
             border: 'none',
-            color: 'inherit',
+            color: '#10b981',
             cursor: 'pointer',
             padding: '0.5rem',
             borderRadius: '50%',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            backgroundColor: 'var(--btn-ghost-hover, #f1f5f9)',
+            backgroundColor: 'rgba(255, 255, 255, 0.05)',
             transition: 'background-color 0.2s'
           }}
         >
@@ -86,14 +86,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           to="/notifications"
           title="Notifications"
           style={{
-            color: 'inherit',
+            color: '#10b981',
             textDecoration: 'none',
             padding: '0.5rem',
             borderRadius: '50%',
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',
-            backgroundColor: 'var(--btn-ghost-hover, #f1f5f9)',
+            backgroundColor: 'rgba(255, 255, 255, 0.05)',
             position: 'relative',
             transition: 'background-color 0.2s'
           }}
@@ -115,7 +115,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </Link>
 
         {/* Vertical divider */}
-        <div style={{ width: '1px', height: '24px', backgroundColor: 'var(--border-color, #e2e8f0)' }} />
+        <div style={{ width: '1px', height: '24px', backgroundColor: 'rgba(255, 255, 255, 0.1)' }} />
 
         {/* Profile Info */}
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
@@ -124,7 +124,7 @@ export const Navbar: React.FC<NavbarProps> = ({
               width: '32px',
               height: '32px',
               borderRadius: '50%',
-              backgroundColor: '#4f46e5',
+              backgroundColor: '#10b981',
               color: '#ffffff',
               display: 'flex',
               alignItems: 'center',
@@ -136,10 +136,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             <User size={16} />
           </div>
           <div className="profile-text" style={{ display: 'flex', flexDirection: 'column' }}>
-            <span style={{ fontSize: '0.85rem', fontWeight: '600', color: 'var(--text-dark, #0f172a)' }}>
+            <span style={{ fontSize: '0.85rem', fontWeight: '600', color: '#f8fafc' }}>
               Demo Admin
             </span>
-            <span style={{ fontSize: '0.75rem', color: 'var(--text-muted, #64748b)' }}>
+            <span style={{ fontSize: '0.75rem', color: '#94a3b8' }}>
               {userEmail}
             </span>
           </div>

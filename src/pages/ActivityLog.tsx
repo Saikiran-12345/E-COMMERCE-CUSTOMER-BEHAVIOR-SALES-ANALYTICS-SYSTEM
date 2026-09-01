@@ -28,7 +28,7 @@ const ACTION_LABELS: Record<string, string> = {
 
 const getActionBadgeColor = (action: string): string => {
   if (action.startsWith('CREATE')) return '#16a34a';
-  if (action.startsWith('UPDATE') || action.startsWith('CONFIRM') || action.startsWith('SHIP') || action.startsWith('DELIVER')) return '#4f46e5';
+  if (action.startsWith('UPDATE') || action.startsWith('CONFIRM') || action.startsWith('SHIP') || action.startsWith('DELIVER')) return '#10b981';
   if (action.startsWith('DELETE') || action.startsWith('CANCEL')) return '#ef4444';
   if (action.includes('RESET') || action.includes('EXPORT') || action.includes('IMPORT')) return '#9333ea';
   return '#64748b';
@@ -79,7 +79,7 @@ export const ActivityLogPage: React.FC = () => {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '1rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Activity size={26} color="#4f46e5" />
+          <Activity size={26} color="#10b981" />
           <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
             Audit Activity Log
           </h1>
@@ -105,7 +105,7 @@ export const ActivityLogPage: React.FC = () => {
         gap: '1rem', marginBottom: '1.5rem'
       }}>
         {[
-          { label: 'Total Events', value: logs.length, color: '#4f46e5' },
+          { label: 'Total Events', value: logs.length, color: '#10b981' },
           { label: 'Creates', value: logs.filter(l => l.action.startsWith('CREATE')).length, color: '#16a34a' },
           { label: 'Updates', value: logs.filter(l => l.action.startsWith('UPDATE') || l.action === 'CONFIRM_ORDER' || l.action === 'SHIP_ORDER' || l.action === 'DELIVER_ORDER').length, color: '#f59e0b' },
           { label: 'Deletes', value: logs.filter(l => l.action.startsWith('DELETE') || l.action === 'CANCEL_ORDER').length, color: '#ef4444' }
@@ -219,7 +219,7 @@ export const ActivityLogPage: React.FC = () => {
             <div style={{ display: 'flex', gap: '0.35rem' }}>
               <button onClick={() => setCurrentPage(1)} disabled={currentPage === 1} style={{ padding: '0.3rem 0.7rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', cursor: currentPage === 1 ? 'not-allowed' : 'pointer', backgroundColor: 'var(--card-bg, #fff)', color: 'var(--text-main, #334155)' }}>«</button>
               <button onClick={() => setCurrentPage(p => Math.max(1, p - 1))} disabled={currentPage === 1} style={{ padding: '0.3rem 0.7rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', cursor: currentPage === 1 ? 'not-allowed' : 'pointer', backgroundColor: 'var(--card-bg, #fff)', color: 'var(--text-main, #334155)' }}>‹</button>
-              <span style={{ padding: '0.3rem 0.75rem', backgroundColor: '#4f46e5', color: '#fff', borderRadius: '6px', fontWeight: '600' }}>{currentPage}</span>
+              <span style={{ padding: '0.3rem 0.75rem', backgroundColor: '#10b981', color: '#fff', borderRadius: '6px', fontWeight: '600' }}>{currentPage}</span>
               <button onClick={() => setCurrentPage(p => Math.min(totalPages, p + 1))} disabled={currentPage === totalPages} style={{ padding: '0.3rem 0.7rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', cursor: currentPage === totalPages ? 'not-allowed' : 'pointer', backgroundColor: 'var(--card-bg, #fff)', color: 'var(--text-main, #334155)' }}>›</button>
               <button onClick={() => setCurrentPage(totalPages)} disabled={currentPage === totalPages} style={{ padding: '0.3rem 0.7rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)', cursor: currentPage === totalPages ? 'not-allowed' : 'pointer', backgroundColor: 'var(--card-bg, #fff)', color: 'var(--text-main, #334155)' }}>»</button>
             </div>

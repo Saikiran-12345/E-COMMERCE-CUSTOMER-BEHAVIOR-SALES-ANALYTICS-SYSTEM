@@ -18,10 +18,10 @@ export const HeatmapGrid: React.FC<HeatmapGridProps> = ({ data, title }) => {
     const ratio = value / maxVal;
     
     // Indigo-based scales
-    if (ratio < 0.2) return '#e0e7ff'; // Indigo 100
-    if (ratio < 0.4) return '#c7d2fe'; // Indigo 200
-    if (ratio < 0.6) return '#818cf8'; // Indigo 400
-    if (ratio < 0.8) return '#4f46e5'; // Indigo 600
+    if (ratio < 0.2) return '#d1fae5'; // Indigo 100
+    if (ratio < 0.4) return '#a7f3d0'; // Indigo 200
+    if (ratio < 0.6) return '#34d399'; // Indigo 400
+    if (ratio < 0.8) return '#10b981'; // Indigo 600
     return '#312e81'; // Indigo 900
   };
 
@@ -126,10 +126,10 @@ export const HeatmapGrid: React.FC<HeatmapGridProps> = ({ data, title }) => {
       }}>
         <span>Less</span>
         <div style={{ width: '10px', height: '10px', backgroundColor: 'var(--bg-main, #f8fafc)', borderRadius: '2px' }} />
-        <div style={{ width: '10px', height: '10px', backgroundColor: '#e0e7ff', borderRadius: '2px' }} />
-        <div style={{ width: '10px', height: '10px', backgroundColor: '#c7d2fe', borderRadius: '2px' }} />
-        <div style={{ width: '10px', height: '10px', backgroundColor: '#818cf8', borderRadius: '2px' }} />
-        <div style={{ width: '10px', height: '10px', backgroundColor: '#4f46e5', borderRadius: '2px' }} />
+        <div style={{ width: '10px', height: '10px', backgroundColor: '#d1fae5', borderRadius: '2px' }} />
+        <div style={{ width: '10px', height: '10px', backgroundColor: '#a7f3d0', borderRadius: '2px' }} />
+        <div style={{ width: '10px', height: '10px', backgroundColor: '#34d399', borderRadius: '2px' }} />
+        <div style={{ width: '10px', height: '10px', backgroundColor: '#10b981', borderRadius: '2px' }} />
         <div style={{ width: '10px', height: '10px', backgroundColor: '#312e81', borderRadius: '2px' }} />
         <span>More</span>
       </div>

@@ -120,7 +120,7 @@ export const CartActivityPage: React.FC = () => {
       }}>
         {/* Add-to-cart rate */}
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.25rem', display: 'flex', alignItems: 'center', gap: '1rem' }}>
-          <div style={{ backgroundColor: '#e0e7ff', color: '#4f46e5', padding: '0.75rem', borderRadius: '10px' }}>
+          <div style={{ backgroundColor: '#d1fae5', color: '#10b981', padding: '0.75rem', borderRadius: '10px' }}>
             <ShoppingCart size={22} />
           </div>
           <div>
@@ -205,7 +205,7 @@ export const CartActivityPage: React.FC = () => {
           }}
         >
           <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.25rem' }}>
-            <PlusCircle size={20} color="#4f46e5" />
+            <PlusCircle size={20} color="#10b981" />
             <h3 style={{ fontSize: '1.1rem', fontWeight: '700', margin: 0, color: 'var(--text-dark, #0f172a)' }}>
               Simulate Live Shopping Cart Activity
             </h3>
@@ -261,7 +261,7 @@ export const CartActivityPage: React.FC = () => {
               <button
                 type="submit"
                 style={{
-                  backgroundColor: '#4f46e5',
+                  backgroundColor: '#10b981',
                   color: '#ffffff',
                   border: 'none',
                   padding: '0.6rem 1.5rem',
@@ -276,8 +276,8 @@ export const CartActivityPage: React.FC = () => {
                   transition: 'background-color 0.2s',
                   height: '38px'
                 }}
-                onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#4338ca')}
-                onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#4f46e5')}
+                onMouseOver={(e) => (e.currentTarget.style.backgroundColor = '#047857')}
+                onMouseOut={(e) => (e.currentTarget.style.backgroundColor = '#10b981')}
               >
                 <Play size={16} />
                 Fire Event
@@ -307,7 +307,7 @@ export const CartActivityPage: React.FC = () => {
         <div style={{ backgroundColor: 'var(--card-bg, #ffffff)', border: '1px solid var(--border-color, #e2e8f0)', borderRadius: '12px', padding: '1.5rem' }}>
           <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '1rem' }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <ClipboardList size={20} color="#4f46e5" />
+              <ClipboardList size={20} color="#10b981" />
               <h3 style={{ fontSize: '1.1rem', fontWeight: '700', margin: 0, color: 'var(--text-dark, #0f172a)' }}>
                 Activity Stream Log
               </h3>

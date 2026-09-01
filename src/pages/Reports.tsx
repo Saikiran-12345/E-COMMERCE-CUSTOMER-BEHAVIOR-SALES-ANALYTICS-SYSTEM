@@ -37,7 +37,7 @@ export const Reports: React.FC = () => {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem' }}>
           <div>
             <h3 style={{ fontSize: '1.1rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)', margin: 0, display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-              <FileText size={20} color="#4f46e5" />
+              <FileText size={20} color="#10b981" />
               Configure Executive Sales Report
             </h3>
             <p style={{ fontSize: '0.8rem', color: 'var(--text-muted, #64748b)', margin: '0.25rem 0 0' }}>
@@ -47,7 +47,7 @@ export const Reports: React.FC = () => {
           <button
             onClick={handlePrint}
             style={{
-              backgroundColor: '#4f46e5',
+              backgroundColor: '#10b981',
               color: '#ffffff',
               border: 'none',
               borderRadius: '8px',
@@ -68,28 +68,28 @@ export const Reports: React.FC = () => {
         <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
           <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.85rem', fontWeight: '500' }}>
             <span onClick={() => handleToggle('kpis')}>
-              {sections.kpis ? <CheckSquare size={18} color="#4f46e5" /> : <Square size={18} />}
+              {sections.kpis ? <CheckSquare size={18} color="#10b981" /> : <Square size={18} />}
             </span>
             Include KPI Summary Metrics
           </label>
 
           <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.85rem', fontWeight: '500' }}>
             <span onClick={() => handleToggle('sales')}>
-              {sections.sales ? <CheckSquare size={18} color="#4f46e5" /> : <Square size={18} />}
+              {sections.sales ? <CheckSquare size={18} color="#10b981" /> : <Square size={18} />}
             </span>
             Include Sales by Category
           </label>
 
           <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.85rem', fontWeight: '500' }}>
             <span onClick={() => handleToggle('products')}>
-              {sections.products ? <CheckSquare size={18} color="#4f46e5" /> : <Square size={18} />}
+              {sections.products ? <CheckSquare size={18} color="#10b981" /> : <Square size={18} />}
             </span>
             Include Top-Selling Products
           </label>
 
           <label style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', cursor: 'pointer', fontSize: '0.85rem', fontWeight: '500' }}>
             <span onClick={() => handleToggle('customers')}>
-              {sections.customers ? <CheckSquare size={18} color="#4f46e5" /> : <Square size={18} />}
+              {sections.customers ? <CheckSquare size={18} color="#10b981" /> : <Square size={18} />}
             </span>
             Include Customer Cohort Segmentation
           </label>

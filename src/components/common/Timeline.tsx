@@ -52,7 +52,7 @@ export const Timeline: React.FC<TimelineProps> = ({ events }) => {
             height: '14px',
             borderRadius: '50%',
             backgroundColor: 'var(--card-bg, #ffffff)',
-            border: `3px solid ${event.color || '#4f46e5'}`,
+            border: `3px solid ${event.color || '#10b981'}`,
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'center',

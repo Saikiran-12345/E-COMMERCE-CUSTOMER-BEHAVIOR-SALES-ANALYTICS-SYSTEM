@@ -72,7 +72,7 @@ export const ProductVariants: React.FC = () => {
     <div>
       <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem' }}>
         <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem' }}>
-          <Layers size={26} color="#4f46e5" />
+          <Layers size={26} color="#10b981" />
           <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
             Product Option Variants
           </h1>
@@ -108,7 +108,7 @@ export const ProductVariants: React.FC = () => {
             borderRadius: '12px', padding: '1.25rem'
           }}>
             <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-              <LayoutGrid size={18} color="#4f46e5" /> Option Matrix for "{activeProduct.name}"
+              <LayoutGrid size={18} color="#10b981" /> Option Matrix for "{activeProduct.name}"
             </h2>
 
             <div style={{ overflowX: 'auto' }}>
@@ -261,7 +261,7 @@ export const ProductVariants: React.FC = () => {
               <button
                 type="submit"
                 style={{
-                  backgroundColor: '#4f46e5', color: '#ffffff', border: 'none', borderRadius: '8px',
+                  backgroundColor: '#10b981', color: '#ffffff', border: 'none', borderRadius: '8px',
                   padding: '0.6rem', fontSize: '0.85rem', fontWeight: 600, cursor: 'pointer',
                   marginTop: '0.5rem', display: 'flex', alignItems: 'center', justifyContent: 'center', gap: '0.35rem'
                 }}

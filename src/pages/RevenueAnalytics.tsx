@@ -77,12 +77,12 @@ export const RevenueAnalytics: React.FC = () => {
     })).sort((a, b) => a.date.localeCompare(b.date));
   }, [orders, grossMargin]);
 
-  const COLORS = ['#4f46e5', '#10b981', '#f59e0b', '#ef4444', '#a855f7', '#6b7280'];
+  const COLORS = ['#10b981', '#10b981', '#f59e0b', '#ef4444', '#a855f7', '#6b7280'];
 
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Landmark size={26} color="#4f46e5" />
+        <Landmark size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Multi-Dimensional Revenue Analytics
         </h1>
@@ -94,7 +94,7 @@ export const RevenueAnalytics: React.FC = () => {
         gap: '1rem', marginBottom: '1.5rem'
       }}>
         {[
-          { title: 'Gross Revenue Accrued', value: `$${totalRevenue.toLocaleString(undefined, { minimumFractionDigits: 2 })}`, icon: <DollarSign size={20} color="#4f46e5" /> },
+          { title: 'Gross Revenue Accrued', value: `$${totalRevenue.toLocaleString(undefined, { minimumFractionDigits: 2 })}`, icon: <DollarSign size={20} color="#10b981" /> },
           { title: 'Estimated Margin Profit', value: `$${grossProfit.toLocaleString(undefined, { minimumFractionDigits: 2 })}`, icon: <Landmark size={20} color="#10b981" /> },
           { title: 'Gross Margin Percentage', value: `${grossMargin.toFixed(1)}%`, icon: <Percent size={20} color="#f59e0b" /> },
           { title: 'Revenue Concentration (Top)', value: `${repeatPurchasersRatio.toFixed(1)}%`, icon: <Layers size={20} color="#a855f7" /> }
@@ -120,15 +120,15 @@ export const RevenueAnalytics: React.FC = () => {
         borderRadius: '12px', padding: '1.25rem', marginBottom: '1.5rem'
       }}>
         <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1.25rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-          <LineChart size={18} color="#4f46e5" /> Historical Revenue & Estimated Profit Trend
+          <LineChart size={18} color="#10b981" /> Historical Revenue & Estimated Profit Trend
         </h2>
         <div style={{ width: '100%', height: '320px' }}>
           <ResponsiveContainer width="100%" height="100%">
             <AreaChart data={monthlyTrendData} margin={{ top: 10, right: 30, left: 20, bottom: 5 }}>
               <defs>
                 <linearGradient id="colorRev" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="5%" stopColor="#4f46e5" stopOpacity={0.2}/>
-                  <stop offset="95%" stopColor="#4f46e5" stopOpacity={0}/>
+                  <stop offset="5%" stopColor="#10b981" stopOpacity={0.2}/>
+                  <stop offset="95%" stopColor="#10b981" stopOpacity={0}/>
                 </linearGradient>
                 <linearGradient id="colorProf" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="5%" stopColor="#10b981" stopOpacity={0.2}/>
@@ -139,7 +139,7 @@ export const RevenueAnalytics: React.FC = () => {
               <YAxis stroke="var(--text-muted, #94a3b8)" />
               <Tooltip formatter={(value) => `$${Number(value).toFixed(2)}`} />
               <Legend />
-              <Area type="monotone" dataKey="Revenue" stroke="#4f46e5" fillOpacity={1} fill="url(#colorRev)" strokeWidth={2} />
+              <Area type="monotone" dataKey="Revenue" stroke="#10b981" fillOpacity={1} fill="url(#colorRev)" strokeWidth={2} />
               <Area type="monotone" dataKey="Profit" stroke="#10b981" fillOpacity={1} fill="url(#colorProf)" strokeWidth={2} />
             </AreaChart>
           </ResponsiveContainer>
@@ -153,7 +153,7 @@ export const RevenueAnalytics: React.FC = () => {
       }}>
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1rem', flexWrap: 'wrap', gap: '1rem' }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: 0, display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <BarChart size={18} color="#4f46e5" /> Revenue Breakdown by Dimension
+            <BarChart size={18} color="#10b981" /> Revenue Breakdown by Dimension
           </h2>
           <div style={{ display: 'flex', gap: '0.35rem' }}>
             {(['category', 'segment', 'city'] as const).map((dim) => (
@@ -162,7 +162,7 @@ export const RevenueAnalytics: React.FC = () => {
                 onClick={() => setSelectedDimension(dim)}
                 style={{
                   padding: '0.4rem 0.8rem', borderRadius: '6px', border: '1px solid var(--border-color, #cbd5e1)',
-                  backgroundColor: selectedDimension === dim ? '#4f46e5' : 'var(--card-bg, #ffffff)',
+                  backgroundColor: selectedDimension === dim ? '#10b981' : 'var(--card-bg, #ffffff)',
                   color: selectedDimension === dim ? '#ffffff' : 'var(--text-main, #334155)',
                   fontSize: '0.8rem', fontWeight: 600, cursor: 'pointer', textTransform: 'capitalize'
                 }}

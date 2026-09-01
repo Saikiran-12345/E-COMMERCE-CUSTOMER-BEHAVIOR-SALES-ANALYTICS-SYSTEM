@@ -20,7 +20,7 @@ export const GlobalSearch: React.FC = () => {
   }, [results]);
 
   const getEntityColor = (type: string) => {
-    if (type === 'product') return '#4f46e5';
+    if (type === 'product') return '#10b981';
     if (type === 'customer') return '#10b981';
     return '#f59e0b';
   };
@@ -28,7 +28,7 @@ export const GlobalSearch: React.FC = () => {
   return (
     <div>
       <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginBottom: '1.5rem' }}>
-        <Search size={26} color="#4f46e5" />
+        <Search size={26} color="#10b981" />
         <h1 style={{ margin: 0, fontSize: '1.8rem', fontWeight: '700', color: 'var(--text-dark, #0f172a)' }}>
           Unified Global Search Center
         </h1>
@@ -107,7 +107,7 @@ export const GlobalSearch: React.FC = () => {
           borderRadius: '12px', padding: '1.25rem'
         }}>
           <h2 style={{ fontSize: '1.1rem', fontWeight: 700, margin: '0 0 1rem 0', display: 'flex', alignItems: 'center', gap: '0.4rem' }}>
-            <History size={18} color="#4f46e5" /> Recent Queries Audit
+            <History size={18} color="#10b981" /> Recent Queries Audit
           </h2>
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.65rem' }}>
             {logs.slice(0, 8).map(log => (
